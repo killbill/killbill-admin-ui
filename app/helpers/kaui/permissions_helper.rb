@@ -16,8 +16,9 @@ module Kaui
     # exchange, unless they hold the *:* role.
     #
     # This lives in a helper (made available to every controller by Kaui::Engine) and not in Kaui::EngineController: the Kaui
-    # layout and sidebar are also rendered by the controllers of the other engines (Kanaui, Kenui, Avatax, ...), which do not
-    # inherit from Kaui::EngineController. Kaui::EngineController has its own copy for its before_action.
+    # navbar and settings sidebar are also rendered by the controllers of the plugin UI engines, which do not inherit from
+    # Kaui::EngineController. For instance the Plugins page (KPM::PluginsController < KPM::EngineController < ApplicationController)
+    # renders the kaui/layouts/kaui_setting_sidebar template. Kaui::EngineController has its own copy for its before_action.
     def kaui_admin_screens_allowed?
       user = respond_to?(:current_user) ? current_user : nil
       return true unless user.respond_to?(:cognito_principal?) && user.cognito_principal?
