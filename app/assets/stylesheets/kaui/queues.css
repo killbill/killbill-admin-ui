@@ -4,31 +4,31 @@
 }
 
 .kaui-queues-index .queues-title {
-  font-weight: 600;
-  font-size: 1.5rem;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-24);
   line-height: 2rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   margin-bottom: 0.25rem;
 }
 
 .kaui-queues-index .queues-subtitle {
-  font-size: 0.875rem;
-  font-weight: 400;
-  color: var(--kb-on-surface-tertiary);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-on-surface-tertiary);
   margin-bottom: 0;
 }
 
 /* ── Main card ───────────────────────────────────────────── */
 .kaui-queues-index .queues-card {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-primary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.75rem;
   overflow: hidden;
 }
 
 /* ── Tab navigation ──────────────────────────────────────── */
 .kaui-queues-index .queues-nav-tabs {
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
   gap: 0.25rem;
 }
 
@@ -40,23 +40,23 @@
   border: none;
   border-bottom: 0.125rem solid transparent;
   border-radius: 0;
-  color: var(--kb-on-surface-quaternary);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   text-decoration: none;
   background: transparent;
   margin-right: 0.75rem;
 }
 
 .kaui-queues-index .queues-nav-tabs .queues-tab-link:hover {
-  color: var(--kb-on-surface-secondary);
-  border-bottom-color: var(--kb-outline-secondary);
+  color: var(--color-on-surface-secondary);
+  border-bottom-color: var(--color-outline-secondary);
 }
 
 .kaui-queues-index .queues-nav-tabs .queues-tab-link.active {
-  color: var(--kb-primary);
-  border-bottom-color: var(--kb-primary);
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
 }
 
 .kaui-queues-index .queues-nav-tabs .queues-tab-link .tab-icon {
@@ -80,15 +80,15 @@
   align-items: center;
   justify-content: space-between;
   padding: 1rem 1.25rem;
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-primary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
 }
 
 .kaui-queues-index .time-scope-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  color: var(--color-on-surface-secondary);
   white-space: nowrap;
 }
 
@@ -98,13 +98,13 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.4375rem 0.875rem;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
-  background: var(--kb-neutral-0);
-  color: var(--kb-on-surface-secondary);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  background: var(--color-neutral-0);
+  color: var(--color-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   text-decoration: none;
   cursor: pointer;
   transition: border-color 0.15s ease, color 0.15s ease;
@@ -112,15 +112,15 @@
 }
 
 .kaui-queues-index .time-scope-btn:hover {
-  border-color: var(--kb-primary);
-  color: var(--kb-primary);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
   text-decoration: none;
 }
 
 .kaui-queues-index .time-scope-btn.active {
-  border-color: var(--kb-primary);
-  color: var(--kb-primary);
-  background: var(--kb-primary-25);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--color-primary-25);
 }
 
 /* ── Radio dot indicator ─────────────────────────────────── */
@@ -130,15 +130,15 @@
   width: 0.9375rem;
   height: 0.9375rem;
   border-radius: 50%;
-  border: 0.125rem solid var(--kb-outline-secondary);
-  background: var(--kb-neutral-0);
+  border: 0.125rem solid var(--color-outline-secondary);
+  background: var(--color-neutral-0);
   transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .kaui-queues-index .time-scope-btn.active .radio-dot {
-  border-color: var(--kb-primary);
-  background-color: var(--kb-primary);
-  box-shadow: inset 0 0 0 0.1875rem var(--kb-neutral-0);
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  box-shadow: inset 0 0 0 0.1875rem var(--color-neutral-0);
 }
 
 /* ── Search bar ──────────────────────────────────────────── */
@@ -149,9 +149,9 @@
 }
 
 .kaui-queues-index .search-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  color: var(--color-on-surface-secondary);
   white-space: nowrap;
 }
 
@@ -165,24 +165,24 @@
   width: 20rem;
   height: 2.25rem;
   padding: 0.375rem 2.25rem 0.375rem 0.875rem;
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.375rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   outline: none;
   transition: border-color 0.15s ease;
 }
 
 .kaui-queues-index .queues-search-input:focus {
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
   box-shadow: 0 0 0 0.1875rem rgba(21, 112, 239, 0.12);
 }
 
 .kaui-queues-index .queues-search-input::placeholder {
-  color: var(--kb-on-surface-quaternary);
-  font-weight: 400;
+  color: var(--color-on-surface-quaternary);
+  font-weight: var(--font-weight-regular);
 }
 
 .kaui-queues-index .search-icon {
@@ -196,12 +196,12 @@
 /* ── Tables ──────────────────────────────────────────────── */
 .kaui-queues-index .queues .bus-table td,
 .kaui-queues-index .queues .notifications-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   display: table-cell !important;
   text-align: left !important;
   vertical-align: top;
@@ -211,33 +211,33 @@
 .kaui-queues-index .queues .bus-table td:nth-of-type(2) span,
 .kaui-queues-index .queues .notifications-table td:nth-of-type(2) span {
   padding: 0.1875rem 0.5rem;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
   border-radius: 0.125rem !important;
-  border: 0.0625rem solid var(--kb-outline-secondary) !important;
+  border: 0.0625rem solid var(--color-outline-secondary) !important;
 }
 
 .kaui-queues-index .queues .bus-table td pre,
 .kaui-queues-index .queues .notifications-table td pre {
   padding: 0.1875rem 0.5rem;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
   border-radius: 0.5rem !important;
-  border: 0.0625rem solid var(--kb-outline-secondary) !important;
+  border: 0.0625rem solid var(--color-outline-secondary) !important;
 }
 
 .kaui-queues-index .queues .bus-table th,
 .kaui-queues-index .queues .notifications-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
@@ -254,9 +254,9 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: "Inter", sans-serif;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-family: var(--font-product);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
 }
 
 .kaui-queues-index .queues .dataTables_paginate span .paginate_button {
@@ -265,30 +265,30 @@
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
   text-decoration: none;
   border: 0 !important;
 }
 
 .kaui-queues-index .queues .dataTables_paginate .paginate_button:hover {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
 }
 
 .kaui-queues-index .queues .dataTables_paginate .paginate_button.current {
-  background-color: var(--kb-surface-container) !important;
+  background-color: var(--color-surface-container) !important;
   border-radius: 0.375rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-queues-index .queues .dataTables_paginate .paginate_button.first,
 .kaui-queues-index .queues .dataTables_paginate .paginate_button.last,
 .kaui-queues-index .queues .dataTables_paginate .paginate_button.next,
 .kaui-queues-index .queues .dataTables_paginate .paginate_button.previous {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 0.5rem 0.875rem;
-  color: var(--kb-neutral-600);
+  color: var(--color-neutral-600);
 }
 
 .kaui-queues-index .queues #bus-table_wrapper .row:nth-of-type(2),
@@ -328,8 +328,8 @@
     to right,
     transparent 0%,
     transparent 0.375rem,
-    var(--kb-outline-secondary) 0.375rem,
-    var(--kb-outline-secondary) 0.5rem
+    var(--color-outline-secondary) 0.375rem,
+    var(--color-outline-secondary) 0.5rem
   );
 }
 
@@ -339,7 +339,7 @@
   top: 1rem;
   width: 0.5rem;
   height: 1.125rem;
-  background-color: var(--kb-neutral-0) !important;
+  background-color: var(--color-neutral-0) !important;
   border-radius: 50%;
   z-index: 1;
 }
@@ -351,7 +351,7 @@
   top: 0.3125rem;
   width: 0.5rem;
   height: 0.5rem;
-  background-color: var(--kb-outline-secondary) !important;
+  background-color: var(--color-outline-secondary) !important;
   border-radius: 50%;
   z-index: 1;
 }

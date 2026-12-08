@@ -33,3 +33,10 @@
  *= require kaui/refunds.css
  *= require kaui/wallets.css
 */
+
+/*
+ * Design-system font (Inter). Kept in this manifest's own body, which
+ * require_self emits first: browsers ignore @import rules placed after other
+ * rules, so the copy in assets/tokens (required further down) is dropped.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');

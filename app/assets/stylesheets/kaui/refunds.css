@@ -2,11 +2,11 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -14,7 +14,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -29,19 +29,19 @@
 /* app/views/kaui/refunds/_form.html.erb */
 
 .process-refund-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .process-refund-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -59,7 +59,7 @@
 .process-refund-modal .form-group.d-flex .form-control:focus {
   outline: none;
   box-shadow: none;
-  border: 0.0625rem solid var(--kb-primary);
+  border: 0.0625rem solid var(--color-primary);
 }
 
 .process-refund-modal .form-group select.form-control {
@@ -79,10 +79,10 @@
 }
 
 .process-refund-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -95,23 +95,23 @@
 
 .process-refund-modal .form-group.d-flex .currency-group .currency {
   border-left: 0 !important;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0 0.375rem 0.375rem 0 !important;
   padding: 0.375rem 0.75rem;
-  font-weight: 400;
-  font-size: 1rem;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-16);
   line-height: 1.5rem;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
 }
 
 .process-refund-modal .toggle-segment {
   display: flex;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   width: fit-content;
   border-radius: 0.375rem;
   overflow: hidden;
-  font-size: 0.875rem;
+  font-size: var(--font-size-14);
 }
 
 .process-refund-modal .toggle-segment .checkbox label {
@@ -119,11 +119,11 @@
   align-items: center;
   padding: 0.625rem 1rem !important;
   cursor: pointer;
-  color: var(--kb-on-surface-secondary);
-  border-right: 0.0625rem solid var(--kb-outline-secondary);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary);
+  border-right: 0.0625rem solid var(--color-outline-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
@@ -155,7 +155,7 @@
   left: 0;
   width: 0.5rem;
   height: 0.5rem;
-  background-color: var(--kb-success-pressed);
+  background-color: var(--color-success-pressed);
   border-radius: 50%;
 }
 
@@ -163,9 +163,9 @@
   .toggle-segment
   .checkbox
   label:has(input[type="radio"]:checked) {
-  background-color: var(--kb-surface-container-low);
-  font-weight: 600;
-  color: var(--kb-neutral-700);
+  background-color: var(--color-surface-container-low);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-700);
   gap: 1rem;
 }
 
@@ -178,8 +178,8 @@
 
 .process-refund-modal .checkbox-label {
   margin: 0;
-  font-weight: 400;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-tertiary);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-tertiary);
 }

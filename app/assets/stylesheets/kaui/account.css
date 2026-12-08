@@ -3,19 +3,19 @@ h1 span.account-child-label {
 }
 
 .account-child-label {
-  color: var(--kb-neutral-0) !important;
+  color: var(--color-neutral-0) !important;
 }
 
 .naked {
   background-color: transparent;
-  color: var(--kb-primary);
+  color: var(--color-primary);
   padding: 0;
   font-size: inherit;
 }
 
 .naked:hover {
   background-color: transparent;
-  color: var(--kb-primary-700);
+  color: var(--color-primary-700);
 }
 
 .title-nav-area .container p {
@@ -83,7 +83,7 @@ table.dataTable thead > tr > th {
 
 .kaui-accounts-index .modal-footer {
   align-items: center;
-  border-top: 0.0625rem solid var(--kb-outline-primary);
+  border-top: 0.0625rem solid var(--color-outline-primary);
   display: flex;
   gap: 0.75rem;
   justify-content: space-between;
@@ -99,11 +99,11 @@ table.dataTable thead > tr > th {
 
 .kaui-accounts-index .advanced-search-button {
   border-radius: 0.75rem;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-semibold);
   height: 2.75rem;
   justify-content: center;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   min-width: 7.75rem;
   padding: 0.625rem 1rem;
   text-transform: none;
@@ -115,46 +115,46 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-accounts-index .advanced-search-button-secondary {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-primary-container);
-  color: var(--kb-primary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-primary-container);
+  color: var(--color-primary);
 }
 
 .kaui-accounts-index .advanced-search-button-secondary:hover {
-  background: var(--kb-primary-25);
-  border-color: var(--kb-primary-200);
-  color: var(--kb-primary);
+  background: var(--color-primary-25);
+  border-color: var(--color-primary-200);
+  color: var(--color-primary);
 }
 
 .kaui-accounts-index .advanced-search-button-ghost {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-secondary);
-  color: var(--kb-on-surface-secondary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-secondary);
+  color: var(--color-on-surface-secondary);
 }
 
 .kaui-accounts-index .advanced-search-button-ghost:hover {
-  background: var(--kb-surface-container-low);
-  border-color: var(--kb-on-surface-quaternary);
-  color: var(--kb-on-surface-primary);
+  background: var(--color-surface-container-low);
+  border-color: var(--color-on-surface-quaternary);
+  color: var(--color-on-surface-primary);
 }
 
 .kaui-accounts-index .advanced-search-button-primary {
-  background: var(--kb-primary-400);
-  border: 0.0625rem solid var(--kb-primary-400);
-  color: var(--kb-neutral-0);
+  background: var(--color-primary-400);
+  border: 0.0625rem solid var(--color-primary-400);
+  color: var(--color-neutral-0);
 }
 
 .kaui-accounts-index .advanced-search-button-primary:hover {
-  background: var(--kb-primary);
-  border-color: var(--kb-primary);
-  color: var(--kb-neutral-0);
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-neutral-0);
 }
 
 .kaui-accounts-index .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .kaui-accounts-index .close-button {
@@ -173,7 +173,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -199,10 +199,10 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-accounts-index .field-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   margin-top: -1.25rem;
   min-width: 9.59375rem;
 }
@@ -259,14 +259,14 @@ table.dataTable thead > tr > th {
 .kaui-accounts-index #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .kaui-accounts-index .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
 }
 
@@ -283,8 +283,8 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-accounts-index .advanced-search-group {
-  background: var(--kb-primary-25);
-  border: 0.125rem solid var(--kb-primary-container);
+  background: var(--color-primary-25);
+  border: 0.125rem solid var(--color-primary-container);
   border-radius: 0.75rem;
   padding: 1rem;
 }
@@ -297,17 +297,17 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-accounts-index .advanced-search-group-title {
-  color: var(--kb-primary);
-  font-size: 0.875rem;
+  color: var(--color-primary);
+  font-size: var(--font-size-14);
   font-weight: 700;
   letter-spacing: 0.03em;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
 }
 
 .kaui-accounts-index .advanced-search-group-description {
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   font-size: 0.8125rem;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   margin-top: 0.125rem;
 }
 
@@ -322,17 +322,17 @@ table.dataTable thead > tr > th {
 
 .kaui-accounts-index .search-field + .search-field::before {
   align-self: center;
-  color: var(--kb-primary-400);
+  color: var(--color-primary-400);
   content: 'AND';
-  font-size: 0.875rem;
+  font-size: var(--font-size-14);
   font-weight: 700;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   padding: 0.75rem 0;
 }
 
 .kaui-accounts-index .advanced-search-rule-row {
   align-items: center;
-  background: var(--kb-neutral-0);
+  background: var(--color-neutral-0);
   border-radius: 0.75rem;
   display: grid;
   gap: 0.75rem;
@@ -358,19 +358,19 @@ table.dataTable thead > tr > th {
 .kaui-accounts-index .advanced-search-add-rule {
   align-items: center;
   align-self: flex-start;
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.75rem;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   display: inline-flex;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   gap: 0.5rem;
   height: 2.75rem;
   padding: 0.625rem 1rem;
 }
 
 .kaui-accounts-index .advanced-search-add-rule:hover {
-  background: var(--kb-neutral-0);
+  background: var(--color-neutral-0);
 }
 
 .kaui-accounts-index .filter-bar-container {
@@ -392,7 +392,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -425,13 +425,13 @@ table.dataTable thead > tr > th {
 
 .kaui-accounts-index .title {
   font-size: 1.125rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .kaui-accounts-index .custom-border-bottom {
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .kaui-accounts-index .dropdown-menu#column-visibility {
@@ -457,8 +457,8 @@ table.dataTable thead > tr > th {
   position: absolute;
   top: 100%;
   right: 9.375rem;
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-secondary);
   max-height: 18.75rem;
   width: 13.75rem;
   overflow-y: auto;
@@ -473,7 +473,7 @@ table.dataTable thead > tr > th {
   text-align: center;
   color: darkgrey;
   padding-top: 0.3125rem;
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
 }
 
 .kaui-accounts-index .icon-drag {
@@ -481,9 +481,9 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-accounts-index .toggle-button-right {
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
   cursor: pointer;
 }
@@ -501,10 +501,10 @@ table.dataTable thead > tr > th {
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -520,14 +520,14 @@ table.dataTable thead > tr > th {
   display: flex;
   gap: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 .kaui-accounts-index .label-group-item-manual:active {
-  background: var(--kb-surface-container-low);
+  background: var(--color-surface-container-low);
 }
 
 .kaui-accounts-index .label-group-item-manual span {
@@ -535,14 +535,14 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-accounts-index .label-group-item-manual:has(input[type="checkbox"]:checked) {
-  background-color: var(--kb-surface-container-low);
+  background-color: var(--color-surface-container-low);
   border-radius: 0.25rem;
   cursor: pointer !important;
 }
 
 .kaui-accounts-index .dropdown-menu.ui-sortable {
   scrollbar-width: thin;
-  scrollbar-color: var(--kb-outline-secondary) transparent;
+  scrollbar-color: var(--color-outline-secondary) transparent;
   border-radius: 0.375rem;
   border: 0.0625rem solid #00000014 !important;
   margin: 0.625rem 0 0;
@@ -554,7 +554,7 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-accounts-index .dropdown-menu.ui-sortable::-webkit-scrollbar-thumb {
-  background-color: var(--kb-outline-secondary);
+  background-color: var(--color-outline-secondary);
   border-radius: 0.1875rem;
 }
 
@@ -568,11 +568,11 @@ table.dataTable thead > tr > th {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
   
 }
@@ -581,7 +581,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -595,19 +595,19 @@ table.dataTable thead > tr > th {
 
 
 .kaui-new-account .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-new-account .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -646,10 +646,10 @@ table.dataTable thead > tr > th {
 }
 
 .kaui-new-account .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -678,10 +678,10 @@ table.dataTable thead > tr > th {
 }
 
 .link-to-parent-account .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .link-to-parent-account .close-button {
@@ -743,14 +743,14 @@ table.dataTable thead > tr > th {
 #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .link-to-parent-account .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
   margin-top: -1.25rem;
 }
@@ -759,7 +759,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -771,10 +771,10 @@ table.dataTable thead > tr > th {
   display: flex;
   gap: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 /* app/views/kaui/accounts/_close_account_modal.html.erb */
@@ -799,18 +799,18 @@ table.dataTable thead > tr > th {
 }
 
 .close_account_modal .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .close_account_modal .control-label {
   margin-top: -1.25rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .close_account_modal .close-button {
@@ -820,14 +820,14 @@ table.dataTable thead > tr > th {
 }
 
 .close_account_modal .form-check label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .close_account_modal .form-group.mb-3 input {
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .close_account_modal .close-button:hover {
@@ -883,14 +883,14 @@ table.dataTable thead > tr > th {
 #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .close_account_modal .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
 }
 
@@ -898,7 +898,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -910,10 +910,10 @@ table.dataTable thead > tr > th {
   display: flex;
   gap: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 /* app/views/kaui/accounts/_account_details.html.erb */
@@ -923,14 +923,14 @@ table.dataTable thead > tr > th {
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .account-details .account-details-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -938,11 +938,11 @@ table.dataTable thead > tr > th {
   margin: 0 0 1rem 0.625rem;
   padding: 0.125rem 0.5rem;
   border-radius: 1.25rem;
-  color: var(--kb-success-hover) !important;
-  border: 0.0625rem solid var(--kb-success-50);
-  background: var(--kb-success-25);
-  font-weight: 500;
-  font-size: 0.75rem;
+  color: var(--color-success-hover) !important;
+  border: 0.0625rem solid var(--color-success-50);
+  background: var(--color-success-25);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
@@ -963,19 +963,19 @@ table.dataTable thead > tr > th {
 }
 
 .account-details .account-details-body h2 {
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
   margin-bottom: 0 !important;
 }
 
 .account-details .account-details-body p {
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 500;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
@@ -988,19 +988,19 @@ table.dataTable thead > tr > th {
   background-color: transparent !important;
   border: none !important;
   text-decoration: none !important;
-  color: var(--kb-error) !important;
-  font-weight: 500;
+  color: var(--color-error) !important;
+  font-weight: var(--font-weight-medium);
   padding-right: 0.3125rem !important;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   margin-bottom: 0.625rem;
 }
 
 .account-details .account-details-body h2 a {
-  color: var(--kb-error) !important;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-error) !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
@@ -1015,10 +1015,10 @@ table.dataTable thead > tr > th {
 }
 
 .account-details .account-details-body button {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-primary);
   display: flex;
   text-transform: capitalize;
   align-items: center;
@@ -1029,12 +1029,12 @@ table.dataTable thead > tr > th {
 .account-details .add_parent a {
   display: inline-block;
   padding: 0.125rem 0.5rem;
-  font-family: system-ui, sans-serif;
-  font-size: 0.875rem;
-  color: var(--kb-neutral-600);
+  font-family: var(--font-product);
+  font-size: var(--font-size-14);
+  color: var(--color-neutral-600);
   text-decoration: none;
-  border: 0.0625rem solid var(--kb-surface-container);
-  background: var(--kb-surface-container-low);
+  border: 0.0625rem solid var(--color-surface-container);
+  background: var(--color-surface-container-low);
 }
 
 .account-details .add_parent a:first-of-type {
@@ -1048,12 +1048,12 @@ table.dataTable thead > tr > th {
   border-bottom-right-radius: 0.25rem;
   border-left: none;
   margin-left: -0.3125rem;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   cursor: pointer;
 }
 
 .account-details .add_parent a:nth-of-type(2):hover {
-  color: var(--kb-neutral-900);
+  color: var(--color-neutral-900);
 }
 
 .account-details .tag-select:hover .tag-as-select-box {
@@ -1079,18 +1079,18 @@ table.dataTable thead > tr > th {
   gap: 0.25rem;
   margin-bottom: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 .account-details .label-group-item-manual:active {
-  background: var(--kb-surface-container-low);
+  background: var(--color-surface-container-low);
 }
 
 .account-details .label-group-item-manual:has(input[type="checkbox"]:checked) {
-  background-color: var(--kb-surface-container-low);
+  background-color: var(--color-surface-container-low);
   border-radius: 0.25rem;
   cursor: pointer !important;
 }
@@ -1100,7 +1100,7 @@ table.dataTable thead > tr > th {
 }
 
 .account-details .tag-as-select-box::-webkit-scrollbar-thumb {
-  background-color: var(--kb-outline-secondary);
+  background-color: var(--color-outline-secondary);
   border-radius: 0.1875rem;
 }
 
@@ -1122,7 +1122,7 @@ table.dataTable thead > tr > th {
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .billing-details .tag-bar.tag-bar-breathe,
@@ -1142,10 +1142,10 @@ table.dataTable thead > tr > th {
 }
 
 .billing-details .billing-details-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -1173,18 +1173,18 @@ table.dataTable thead > tr > th {
 .billing-details .info-item b {
   display: block;
   margin-bottom: 0.25rem;
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
 .billing-details .info-item p {
   margin: 0;
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 500;
-  font-size: 0.875rem !important;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14) !important;
   text-align: left;
 }
 
@@ -1193,37 +1193,37 @@ table.dataTable thead > tr > th {
   padding: 0.25rem 0.625rem;
   border-radius: 0.75rem;
   font-size: 0.8125rem;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
 }
 
 .billing-details .badge.success {
-  background-color: var(--kb-success-25);
-  color: var(--kb-success-hover) !important;
-  font-weight: 500;
-  font-size: 0.875rem;
-  border: 0.0625rem solid var(--kb-success-50);
+  background-color: var(--color-success-25);
+  color: var(--color-success-hover) !important;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  border: 0.0625rem solid var(--color-success-50);
 }
 
 .billing-details .badge.danger {
-  background-color: var(--kb-error-50);
-  color: var(--kb-error-700) !important;
-  font-weight: 500;
-  font-size: 0.875rem;
-  border: 0.0625rem solid var(--kb-error-container);
+  background-color: var(--color-error-50);
+  color: var(--color-error-700) !important;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  border: 0.0625rem solid var(--color-error-container);
 }
 
 .billing-details .badge.neutral {
-  background-color: var(--kb-outline-primary);
-  color: var(--kb-on-surface-tertiary);
+  background-color: var(--color-outline-primary);
+  color: var(--color-on-surface-tertiary);
 }
 
 .billing-details .trigger-invoice-box b {
   display: block;
   margin-bottom: 0.25rem;
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
@@ -1242,13 +1242,13 @@ table.dataTable thead > tr > th {
 }
 
 .billing-details .form-check-input:checked {
-  background-color: var(--kb-primary);
-  border-color: var(--kb-primary);
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
 }
 
 .billing-details .custom-date-input-wrapper {
   padding: 0 0.625rem !important;
-  border: 0.0625rem solid var(--kb-outline-secondary) !important;
+  border: 0.0625rem solid var(--color-outline-secondary) !important;
   border-radius: 0.375rem;
   cursor: pointer;
 }
@@ -1263,13 +1263,13 @@ table.dataTable thead > tr > th {
   outline: none;
   box-shadow: none;
   padding: 0 !important;
-  font-size: 1rem;
-  color: var(--kb-on-surface-tertiary);
+  font-size: var(--font-size-16);
+  color: var(--color-on-surface-tertiary);
   height: 2.5rem;
 }
 
 .billing-details .custom-date-input-wrapper input::placeholder {
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
 }
 
 .billing-details .custom-date-input-wrapper input.form-control {
@@ -1285,12 +1285,12 @@ table.dataTable thead > tr > th {
 }
 
 .personal-details-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   text-align: left;
   margin-bottom: 1.25rem;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
   padding-bottom: 0.5rem;
 }
 
@@ -1299,18 +1299,18 @@ table.dataTable thead > tr > th {
 }
 
 .personal-details .info-item b {
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
 .personal-details .info-item p {
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 500;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
   margin: 0;
 }
@@ -1323,11 +1323,11 @@ table.dataTable thead > tr > th {
 }
 
 .personal-details .email-chip {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
   border-radius: 1rem;
   padding: 0.25rem 0.625rem;
   font-size: 0.8125rem;
-  color: var(--kb-neutral-700);
+  color: var(--color-neutral-700);
   display: inline-flex;
   align-items: center;
 }
@@ -1335,15 +1335,15 @@ table.dataTable thead > tr > th {
 .personal-details .email-chip .remove {
   margin-left: 0.5rem;
   cursor: pointer;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
 }
 
 .personal-details .add-link {
   display: flex;
   align-items: center;
   gap: 0.25rem;
-  font-size: 0.875rem;
-  color: var(--kb-primary);
+  font-size: var(--font-size-14);
+  color: var(--color-primary);
   text-decoration: none;
 }
 
@@ -1366,12 +1366,12 @@ table.dataTable thead > tr > th {
   flex-direction: row;
   border-radius: 0.25rem;
   gap: 0.25rem;
-  border: 0.0625rem solid var(--kb-outline-primary);
-  background-color: var(--kb-surface-container-low);
+  border: 0.0625rem solid var(--color-outline-primary);
+  background-color: var(--color-surface-container-low);
   padding: 0.125rem 0.5rem;
-  font-size: 0.875rem;
-  color: var(--kb-on-surface-secondary);
-  line-height: 1.25rem;
+  font-size: var(--font-size-14);
+  color: var(--color-on-surface-secondary);
+  line-height: var(--line-height-20);
 }
 
 /* app/views/kaui/accounts/_payment_gateways.html.erb */
@@ -1385,14 +1385,14 @@ table.dataTable thead > tr > th {
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .payment-methods .payment-methods-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -1407,7 +1407,7 @@ table.dataTable thead > tr > th {
 .payment-methods .info-wrapper {
   border: none !important;
   margin-top: 1.25rem;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary) !important;
+  border-bottom: 0.0625rem solid var(--color-outline-primary) !important;
 }
 
 .payment-methods .info-wrapper .toggler {
@@ -1417,9 +1417,9 @@ table.dataTable thead > tr > th {
 }
 
 .payment-methods .payment-method {
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
   padding: 0.375rem 0;
-  font-family: sans-serif;
+  font-family: var(--font-product);
   position: relative;
 }
 
@@ -1438,19 +1438,19 @@ table.dataTable thead > tr > th {
 }
 
 .payment-methods .column strong {
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
   margin-bottom: 0.25rem;
 }
 
 .payment-methods .column div {
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 500;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
@@ -1466,14 +1466,14 @@ table.dataTable thead > tr > th {
 .payment-methods .copy-icon {
   margin-left: 0.5rem;
   cursor: pointer;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
 }
 
 .payment-methods .delete-link {
-  color: var(--kb-error);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-error);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
   cursor: pointer;
   margin-right: 0.75rem;
@@ -1487,18 +1487,18 @@ table.dataTable thead > tr > th {
 }
 
 .payment-methods .primary {
-  color: var(--kb-on-surface-quaternary);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
 .payment-methods .make-primary {
-  font-weight: 500;
-  color: var(--kb-on-surface-tertiary);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-on-surface-tertiary);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
   cursor: pointer;
   text-decoration: none;
@@ -1514,7 +1514,7 @@ table.dataTable thead > tr > th {
 .payment-methods .toggle-checkbox:checked + .payment-summary + .payment-detail {
   max-height: 62.5rem;
   padding-top: 0.75rem;
-  border-top: 0.0625rem solid var(--kb-outline-primary);
+  border-top: 0.0625rem solid var(--color-outline-primary);
   margin-top: 0.75rem;
 }
 
@@ -1539,7 +1539,7 @@ table.dataTable thead > tr > th {
   position: absolute;
   top: 1.75rem;
   right: 0;
-  background: var(--kb-neutral-0);
+  background: var(--color-neutral-0);
   border-radius: 0.75rem;
   box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.1);
   min-width: 8.75rem;
@@ -1562,20 +1562,20 @@ table.dataTable thead > tr > th {
 }
 
 .payment-methods .action-dropdown li:hover {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
 }
 
 .payment-methods .action-dropdown a {
   text-decoration: none;
-  color: var(--kb-on-surface-secondary);
-  font-weight: 500;
+  color: var(--color-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
   display: flex;
   align-items: center;
   gap: 0.625rem;
 }
 
 .payment-methods .action-dropdown i {
-  font-size: 1rem;
+  font-size: var(--font-size-16);
 }
 
 .payment-methods .menu-toggle:checked ~ .dropdown-overlay {
@@ -1602,19 +1602,19 @@ table.dataTable thead > tr > th {
 .payment-methods .payment-method-details .detail-item b {
   display: block;
   margin-bottom: 0.25rem;
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
 .payment-methods .payment-method-details .detail-item span {
   display: block;
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 400;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
@@ -1632,11 +1632,11 @@ table.dataTable thead > tr > th {
 /* app/views/kaui/custom_fields/_list_bar.html.erb */
 
 .list-bar-custom-fields strong {
-  font-weight: 600;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
 }
 .list-bar-custom-fields .tag-select-box label {
   margin: 0;
@@ -1645,16 +1645,16 @@ table.dataTable thead > tr > th {
 
 .list-bar-custom-fields .tag-description {
   border-radius: 0.25rem;
-  background-color: var(--kb-surface-container-low);
+  background-color: var(--color-surface-container-low);
   padding: 0.125rem 0.5rem;
   margin: 0 0.25rem;
-  font-weight: 500;
-  font-size: 0.75rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   letter-spacing: 0;
   text-align: center;
-  color: var(--kb-on-surface-quaternary);
-  border: 0.0625rem solid var(--kb-surface-container);
+  color: var(--color-on-surface-quaternary);
+  border: 0.0625rem solid var(--color-surface-container);
 }
 
 /* app/views/kaui/charges/new.html.erb */
@@ -1663,11 +1663,11 @@ table.dataTable thead > tr > th {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1rem 0;
   margin-bottom: 1.5rem;
 }
@@ -1676,7 +1676,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1691,19 +1691,19 @@ table.dataTable thead > tr > th {
 /* app/views/kaui/charges/_form.html.erb */
 
 .add-new-charge-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .add-new-charge-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -1721,7 +1721,7 @@ table.dataTable thead > tr > th {
 .add-new-charge-modal .form-group.d-flex .form-control:focus {
   outline: none;
   box-shadow: none;
-  border: 0.0625rem solid var(--kb-primary);
+  border: 0.0625rem solid var(--color-primary);
 }
 
 .add-new-charge-modal .form-group select.form-control {
@@ -1741,10 +1741,10 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-charge-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -1766,11 +1766,11 @@ table.dataTable thead > tr > th {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1rem 0;
   margin-bottom: 1.5rem;
 }
@@ -1779,7 +1779,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1792,19 +1792,19 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-credit-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .add-new-credit-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -1822,7 +1822,7 @@ table.dataTable thead > tr > th {
 .add-new-credit-modal .form-group.d-flex .form-control:focus {
   outline: none;
   box-shadow: none;
-  border: 0.0625rem solid var(--kb-primary);
+  border: 0.0625rem solid var(--color-primary);
 }
 
 .add-new-credit-modal .form-group select.form-control {
@@ -1845,10 +1845,10 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-credit-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -1870,11 +1870,11 @@ table.dataTable thead > tr > th {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1rem 0;
   margin-bottom: 1.5rem;
 }
@@ -1883,7 +1883,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1896,19 +1896,19 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-account-email-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .add-new-account-email-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -1929,10 +1929,10 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-account-email-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -1944,11 +1944,11 @@ table.dataTable thead > tr > th {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -1956,7 +1956,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1969,19 +1969,19 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-payment-method-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .add-new-payment-method-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -2002,10 +2002,10 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-payment-method-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -2016,7 +2016,7 @@ table.dataTable thead > tr > th {
   background-color: transparent !important;
   border: none !important;
   text-decoration: none !important;
-  color: var(--kb-primary) !important;
+  color: var(--color-primary) !important;
   margin-bottom: 1rem;
 }
 
@@ -2025,11 +2025,11 @@ table.dataTable thead > tr > th {
 }
 
 .add-new-payment-method-modal .payment-method-form table thead th {
-  color: var(--kb-on-surface-quaternary);
-  font-weight: 500 !important;
-  font-size: 0.75rem;
+  color: var(--color-on-surface-quaternary);
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
-  background: var(--kb-surface-container-low) !important;
+  background: var(--color-surface-container-low) !important;
 }
 
 .add-new-payment-method-modal .payment-method-form table thead th:first-child {
@@ -2060,11 +2060,11 @@ table.dataTable thead > tr > th {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -2072,7 +2072,7 @@ table.dataTable thead > tr > th {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -2085,19 +2085,19 @@ table.dataTable thead > tr > th {
 }
 
 .process-transaction-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .process-transaction-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -2115,7 +2115,7 @@ table.dataTable thead > tr > th {
 .process-transaction-modal .form-group.d-flex .form-control:focus {
   outline: none;
   box-shadow: none;
-  border: 0.0625rem solid var(--kb-primary);
+  border: 0.0625rem solid var(--color-primary);
 }
 
 .process-transaction-modal .form-group select.form-control {
@@ -2135,10 +2135,10 @@ table.dataTable thead > tr > th {
 }
 
 .process-transaction-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -2158,7 +2158,7 @@ table.dataTable thead > tr > th {
   background-color: transparent !important;
   border: none !important;
   text-decoration: none !important;
-  color: var(--kb-primary) !important;
+  color: var(--color-primary) !important;
   margin-bottom: 1rem;
 }
 
@@ -2168,7 +2168,7 @@ table.dataTable thead > tr > th {
 }
 
 .process-transaction-modal .payment-method-form table tr:last-of-type {
-  border-color: var(--kb-outline-secondary) !important;
+  border-color: var(--color-outline-secondary) !important;
 }
 
 .process-transaction-modal .payment-method-form .table>:not(:last-child)>:last-child>* {
@@ -2176,11 +2176,11 @@ table.dataTable thead > tr > th {
 }
 
 .process-transaction-modal .payment-method-form table thead th {
-  color: var(--kb-on-surface-quaternary);
-  font-weight: 500 !important;
-  font-size: 0.75rem;
+  color: var(--color-on-surface-quaternary);
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
-  background: var(--kb-surface-container-low) !important;
+  background: var(--color-surface-container-low) !important;
   text-transform: capitalize;
 }
 

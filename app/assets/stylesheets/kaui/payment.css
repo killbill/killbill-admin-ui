@@ -3,9 +3,9 @@
   border-bottom: 0;
   margin: 0;
   padding-bottom: 0.625rem;
-  font-size: 1rem;
+  font-size: var(--font-size-16);
   font-weight: 700;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
 }
 
 .payment-details {
@@ -45,7 +45,7 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .payments-index .payments-table th,
@@ -55,27 +55,27 @@
 }
 
 .payments-index .payments .payments-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
 .payments-index .payments .bundle-details-header b {
-  font-weight: 600;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
 }
 
 .payments-index .payments .bundle-details-header p {
-  font-weight: 400;
-  font-size: 0.75rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
 }
 
 .payments-index .payments .payments-table {
@@ -85,22 +85,22 @@
 
 .payments-index .payments .payments-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .payments-index .payments .payments-table tr td:not(:first-child) a {
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   text-decoration: none !important;
 }
 
 .payments-index .payments .payments-table tr td a.payment-number-link {
-  color: var(--kb-primary) !important;
-  font-weight: 600;
+  color: var(--color-primary) !important;
+  font-weight: var(--font-weight-semibold);
 }
 
 .payments-index .payments .payments-table td:first-child {
@@ -117,11 +117,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-success-25);
-  border: 0.0625rem solid var(--kb-success-50);
-  color: var(--kb-success-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-success-25);
+  border: 0.0625rem solid var(--color-success-50);
+  color: var(--color-success-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -142,11 +142,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-error-25);
-  border: 0.0625rem solid var(--kb-error-50);
-  color: var(--kb-error-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-error-25);
+  border: 0.0625rem solid var(--color-error-50);
+  color: var(--color-error-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -167,11 +167,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-surface-container-low);
-  border: 0.0625rem solid var(--kb-surface-container);
-  color: var(--kb-on-surface-secondary);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-surface-container-low);
+  border: 0.0625rem solid var(--color-surface-container);
+  color: var(--color-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -179,42 +179,42 @@
 .payments-index .payments .payments-table .category-bedge {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-surface-container) !important;
+  border: 0.0625rem solid var(--color-surface-container) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-secondary) !important;
-  background-color: var(--kb-surface-container-low);
+  color: var(--color-on-surface-secondary) !important;
+  background-color: var(--color-surface-container-low);
   text-transform: capitalize;
 }
 
 .payments-index .payments .payments-table .phase-type {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-primary-50) !important;
+  border: 0.0625rem solid var(--color-primary-50) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-primary) !important;
-  background-color: var(--kb-primary-25);
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-25);
   text-transform: capitalize;
 }
 
 .payments-index .payments .payments-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.75rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .payments-index .payments .search table th:first-of-type, .search table td:first-of-type {
-  font-weight: 500 !important;
+  font-weight: var(--font-weight-medium) !important;
 }
 
 .payments-index .payments .cancel-menu ul {
@@ -228,15 +228,15 @@
 }
 
 .payments-index .payments .cancel-menu li:hover {
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .payments-index .payments .cancel-menu li a {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20) !important;
   letter-spacing: 0 !important;
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
   text-transform: capitalize !important;
   text-decoration: none;
 }
@@ -245,13 +245,13 @@
   background-color: transparent !important;
   border: none !important;
   padding: 0 !important;
-  color: var(--kb-error) !important;
+  color: var(--color-error) !important;
   flex-direction: row-reverse;
   text-transform: capitalize;
   gap: 0.0625rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
   margin-left: 0.75rem;
   text-decoration: none;
@@ -269,29 +269,29 @@
 }
 
 .payments-index .payments .change-btn {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   margin-left: 0.75rem;
   text-decoration: none;
 }
 
 .payments-index .payments .pagination a:not(:first-child):not(:last-child) {
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   display: flex;
   align-items: center;
   padding: 0.5rem 1rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
 .payments-index .payments .pagination a:not(:first-child):not(:last-child).btn-primary {
-  color: var(--kb-on-surface-secondary);
-  background-color: var(--kb-surface-container) !important;
+  color: var(--color-on-surface-secondary);
+  background-color: var(--color-surface-container) !important;
   border: 0 !important;
 }
 
@@ -299,9 +299,9 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-family: var(--font-product);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
 }
 
 .payments-index .payments .dataTables_paginate span .paginate_button {
@@ -310,28 +310,28 @@
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: var(--kb-on-surface-quaternary) !important; 
+  color: var(--color-on-surface-quaternary) !important; 
   text-decoration: none;
   border: 0 !important;
 }
 
 .payments-index .payments .dataTables_paginate .paginate_button:hover {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
 }
 
 .payments-index .payments .dataTables_paginate .paginate_button.current {
-  background-color: var(--kb-surface-container) !important;
+  background-color: var(--color-surface-container) !important;
   border-radius: 0.375rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .payments-index .payments .dataTables_paginate .paginate_button.last,
 .payments-index .payments .dataTables_paginate .paginate_button.previous {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 0.5rem 0.875rem;
-  color: var(--kb-neutral-600);
+  color: var(--color-neutral-600);
 }
 
 
@@ -360,10 +360,10 @@
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -371,10 +371,10 @@
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -395,14 +395,14 @@
   display: flex;
   gap: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 .payments-index .label-group-item-manual:active {
-  background: var(--kb-surface-container-low);
+  background: var(--color-surface-container-low);
   cursor: grabbing;
 }
 
@@ -411,7 +411,7 @@
 }
 
 .payments-index .label-group-item-manual:has(input[type="checkbox"]:checked) {
-  background-color: var(--kb-surface-container-low);
+  background-color: var(--color-surface-container-low);
   border-radius: 0.25rem;
   cursor: pointer !important;
 }
@@ -427,7 +427,7 @@
 
 .payments-index .dropdown-menu.ui-sortable {
   scrollbar-width: thin;
-  scrollbar-color: var(--kb-outline-secondary) transparent;
+  scrollbar-color: var(--color-outline-secondary) transparent;
   border-radius: 0.375rem;
   border: 0.0625rem solid #00000014 !important;
   margin: 0.625rem 0 0;
@@ -439,7 +439,7 @@
 }
 
 .payments-index .dropdown-menu.ui-sortable::-webkit-scrollbar-thumb {
-  background-color: var(--kb-outline-secondary);
+  background-color: var(--color-outline-secondary);
   border-radius: 0.1875rem;
 }
 
@@ -471,7 +471,7 @@
 
 .payments-index .modal-footer {
   align-items: center;
-  border-top: 0.0625rem solid var(--kb-outline-primary);
+  border-top: 0.0625rem solid var(--color-outline-primary);
   display: flex;
   gap: 0.75rem;
   justify-content: space-between;
@@ -487,11 +487,11 @@
 
 .payments-index .advanced-search-button {
   border-radius: 0.75rem;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-semibold);
   height: 2.75rem;
   justify-content: center;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   min-width: 7.75rem;
   padding: 0.625rem 1rem;
   text-transform: none;
@@ -503,46 +503,46 @@
 }
 
 .payments-index .advanced-search-button-secondary {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-primary-container);
-  color: var(--kb-primary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-primary-container);
+  color: var(--color-primary);
 }
 
 .payments-index .advanced-search-button-secondary:hover {
-  background: var(--kb-primary-25);
-  border-color: var(--kb-primary-200);
-  color: var(--kb-primary);
+  background: var(--color-primary-25);
+  border-color: var(--color-primary-200);
+  color: var(--color-primary);
 }
 
 .payments-index .advanced-search-button-ghost {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-secondary);
-  color: var(--kb-on-surface-secondary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-secondary);
+  color: var(--color-on-surface-secondary);
 }
 
 .payments-index .advanced-search-button-ghost:hover {
-  background: var(--kb-surface-container-low);
-  border-color: var(--kb-on-surface-quaternary);
-  color: var(--kb-on-surface-primary);
+  background: var(--color-surface-container-low);
+  border-color: var(--color-on-surface-quaternary);
+  color: var(--color-on-surface-primary);
 }
 
 .payments-index .advanced-search-button-primary {
-  background: var(--kb-primary-400);
-  border: 0.0625rem solid var(--kb-primary-400);
-  color: var(--kb-neutral-0);
+  background: var(--color-primary-400);
+  border: 0.0625rem solid var(--color-primary-400);
+  color: var(--color-neutral-0);
 }
 
 .payments-index .advanced-search-button-primary:hover {
-  background: var(--kb-primary);
-  border-color: var(--kb-primary);
-  color: var(--kb-neutral-0);
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-neutral-0);
 }
 
 .payments-index .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .payments-index .close-button {
@@ -561,7 +561,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -587,10 +587,10 @@
 }
 
 .payments-index .field-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   margin-top: -1.25rem;
   min-width: 9.59375rem;
 }
@@ -647,14 +647,14 @@
 .payments-index #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .payments-index .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
 }
 
@@ -671,8 +671,8 @@
 }
 
 .payments-index .advanced-search-group {
-  background: var(--kb-primary-25);
-  border: 0.125rem solid var(--kb-primary-container);
+  background: var(--color-primary-25);
+  border: 0.125rem solid var(--color-primary-container);
   border-radius: 0.75rem;
   padding: 1rem;
 }
@@ -688,17 +688,17 @@
 
 .payments-index .search-field + .search-field::before {
   align-self: center;
-  color: var(--kb-primary-400);
+  color: var(--color-primary-400);
   content: 'AND';
-  font-size: 0.875rem;
+  font-size: var(--font-size-14);
   font-weight: 700;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   padding: 0.75rem 0;
 }
 
 .payments-index .advanced-search-rule-row {
   align-items: center;
-  background: var(--kb-neutral-0);
+  background: var(--color-neutral-0);
   border-radius: 0.75rem;
   display: grid;
   gap: 0.75rem;
@@ -724,19 +724,19 @@
 .payments-index .advanced-search-add-rule {
   align-items: center;
   align-self: flex-start;
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.75rem;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   display: inline-flex;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   gap: 0.5rem;
   height: 2.75rem;
   padding: 0.625rem 1rem;
 }
 
 .payments-index .advanced-search-add-rule:hover {
-  background: var(--kb-neutral-0);
+  background: var(--color-neutral-0);
 }
 
 .payments-index .filter-bar-container {
@@ -758,7 +758,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -799,14 +799,14 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .payments-show .payments .payments-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -829,28 +829,28 @@
 }
 
 .payments-show .payment-table tr td:not(:first-child) a {
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   text-decoration: none !important;
 }
 
 .payments-show .payment-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem !important;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .payments-show .payment-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
   vertical-align: baseline !important;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .payments-show .payment-table .alert-success {
@@ -859,11 +859,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-success-25);
-  border: 0.0625rem solid var(--kb-success-50);
-  color: var(--kb-success-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-success-25);
+  border: 0.0625rem solid var(--color-success-50);
+  color: var(--color-success-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -879,14 +879,14 @@
 .payments-show .payment-table .phase-type {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-primary-50) !important;
+  border: 0.0625rem solid var(--color-primary-50) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-primary) !important;
-  background-color: var(--kb-primary-25);
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-25);
   text-transform: capitalize;
 }
 
@@ -906,11 +906,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-error-25);
-  border: 0.0625rem solid var(--kb-error-50);
-  color: var(--kb-error-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-error-25);
+  border: 0.0625rem solid var(--color-error-50);
+  color: var(--color-error-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -926,18 +926,18 @@
 }
 
 .payments-show .payments-detail b {
-  font-weight: 600;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .payments-show .payments-detail p,
 .payments-show .payments-detail p a {
-  font-weight: 400;
-  font-size: 0.75rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-quaternary);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-quaternary);
   text-decoration: none;
 }
 
@@ -951,19 +951,19 @@
   padding: 0 !important;
   background-color: transparent !important;
   border: none !important;
-  color: var(--kb-primary) !important;
+  color: var(--color-primary) !important;
 }
 
 .payments-show .invoice-totals p {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
   margin-bottom: 0.5rem !important;
 }
 
 .payments-show .payment-link a {
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
   text-decoration: none !important;
 }
 
@@ -991,18 +991,18 @@
   gap: 0.25rem;
   margin-bottom: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 .payments-show .label-group-item-manual:active {
-  background: var(--kb-surface-container-low);
+  background: var(--color-surface-container-low);
 }
 
 .payments-show .label-group-item-manual:has(input[type="checkbox"]:checked) {
-  background-color: var(--kb-surface-container-low);
+  background-color: var(--color-surface-container-low);
   border-radius: 0.25rem;
   cursor: pointer !important;
 }
@@ -1012,7 +1012,7 @@
 }
 
 .payments-show .tag-as-select-box::-webkit-scrollbar-thumb {
-  background-color: var(--kb-outline-secondary);
+  background-color: var(--color-outline-secondary);
   border-radius: 0.1875rem;
 }
 
@@ -1040,7 +1040,7 @@
 }
 
 .payments-show .gateway-link a {
-  color: var(--kb-primary) !important;
+  color: var(--color-primary) !important;
   text-decoration: none !important;
 }
 
@@ -1055,19 +1055,19 @@
 .payments-show .payment-method-details .detail-item b {
   display: block;
   margin-bottom: 0.25rem;
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
 .payments-show .payment-method-details .detail-item span {
   display: block;
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 400;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
@@ -1077,11 +1077,11 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1rem 0;
   margin-bottom: 1.5rem;
 }
@@ -1090,7 +1090,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1105,19 +1105,19 @@
 /* app/views/kaui/payments/_form.html.erb */
 
 .process-payment-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .process-payment-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -1154,10 +1154,10 @@
 }
 
 .process-payment-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -1170,39 +1170,39 @@
 
 .process-payment-modal .form-group.d-flex .currency-group .currency {
   border-left: 0 !important;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0 0.375rem 0.375rem 0 !important;
   padding: 0.375rem 0.75rem;
-  font-weight: 400;
-  font-size: 1rem;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-16);
   line-height: 1.5rem;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
 }
 
 .process-payment-modal .help-block {
   margin: 0;
-  font-weight: 400;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-tertiary);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-tertiary);
 }
 
 app/views/kaui/payment_methods/_new_creditcard_payment_method.html.erb
 
 .add-new-payment-method-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .add-new-payment-method-modal .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -1240,9 +1240,9 @@ app/views/kaui/payment_methods/_new_creditcard_payment_method.html.erb
   padding-left: 0;
   padding-right: 0;
   width: fit-content;
-  color: var(--kb-on-surface-quaternary);
-  font-weight: 400;
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-16);
   line-height: 1.75rem;
 }
 
@@ -1254,14 +1254,14 @@ app/views/kaui/payment_methods/_new_creditcard_payment_method.html.erb
 
 .add-new-payment-method-modal .expiry-date:focus-within div:nth-child(2),
 .add-new-payment-method-modal .expiry-date:focus-within input {
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .add-new-payment-method-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;

@@ -3,14 +3,14 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .kaui-tag-definitions-index .tag-definitions-details-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -21,53 +21,53 @@
 
 .kaui-tag-definitions-index table th {
   padding: 0.375rem 0.75rem !important;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
   white-space: nowrap;
 }
 
 .kaui-tag-definitions-index table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .kaui-tag-definitions-index .clickable-id {
   cursor: pointer;
-  color: var(--kb-primary) !important;
+  color: var(--color-primary) !important;
   text-decoration: underline;
   transition: color 0.2s ease;
 }
 
 .kaui-tag-definitions-index .clickable-id:hover {
-  color: var(--kb-primary-700) !important;
+  color: var(--color-primary-700) !important;
 }
 
 /* Custom Object ID Tooltip Styles */
 .object-id-tooltip {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-primary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
   box-shadow: 0 0.25rem 0.375rem -0.0625rem rgba(0, 0, 0, 0.1),
               0 0.125rem 0.25rem -0.0625rem rgba(0, 0, 0, 0.06);
   padding: 0.75rem;
   min-width: 12.5rem;
   max-width: 18.75rem;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-product);
   display: none;
 }
 
 .object-id-tooltip .tooltip-header {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--kb-on-surface-tertiary);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-on-surface-tertiary);
   margin-bottom: 0.5rem;
   text-transform: uppercase;
   letter-spacing: 0.03125rem;
@@ -81,16 +81,16 @@
 }
 
 .object-id-tooltip .tooltip-id {
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--kb-neutral-700);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-700);
   word-break: break-all;
   flex: 1;
 }
 
 .object-id-tooltip .copy-btn {
-  background: var(--kb-surface-container);
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  background: var(--color-surface-container);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.25rem;
   padding: 0.25rem;
   cursor: pointer;
@@ -102,12 +102,12 @@
 }
 
 .object-id-tooltip .copy-btn:hover {
-  background: var(--kb-outline-primary);
-  border-color: var(--kb-on-surface-quaternary);
+  background: var(--color-outline-primary);
+  border-color: var(--color-on-surface-quaternary);
 }
 
 .object-id-tooltip .copy-btn:active {
-  background: var(--kb-outline-secondary);
+  background: var(--color-outline-secondary);
   transform: scale(0.95);
 }
 
@@ -119,11 +119,11 @@
   span {
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-primary-25);
-  border: 0.0625rem solid var(--kb-primary-50);
-  color: var(--kb-primary);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-primary-25);
+  border: 0.0625rem solid var(--color-primary-50);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
@@ -135,11 +135,11 @@
   .true {
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-success-25);
-  border: 0.0625rem solid var(--kb-success-50);
-  color: var(--kb-success-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-success-25);
+  border: 0.0625rem solid var(--color-success-50);
+  color: var(--color-success-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
@@ -151,11 +151,11 @@
   .false {
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-error-25);
-  border: 0.0625rem solid var(--kb-error-50);
-  color: var(--kb-error-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-error-25);
+  border: 0.0625rem solid var(--color-error-50);
+  color: var(--color-error-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
@@ -165,10 +165,10 @@
   tr
   td:nth-of-type(6)
   a {
-  color: var(--kb-error);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-error);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   text-decoration: none;
 }
 
@@ -178,11 +178,11 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -190,7 +190,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -203,10 +203,10 @@
 }
 
 .add-new-tag-definition-details .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .add-new-tag-definition-details select.form-control {
@@ -221,7 +221,7 @@
 .add-new-tag-definition-details select:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .add-new-tag-definition-details .form-group .form-control {
@@ -235,7 +235,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -265,10 +265,10 @@
 .kaui-account-timelines-show .download-button-right {
   float: right;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -291,10 +291,10 @@
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -302,10 +302,10 @@
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -348,10 +348,10 @@
 }
 
 .kaui-account-timelines-show .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .kaui-account-timelines-show .close-button {
@@ -370,7 +370,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -396,10 +396,10 @@
 }
 
 .kaui-account-timelines-show .field-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   margin-top: -1.25rem;
   min-width: 9.59375rem;
 }
@@ -456,14 +456,14 @@
 .kaui-account-timelines-show #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .kaui-account-timelines-show .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
 }
 
@@ -493,7 +493,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;

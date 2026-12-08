@@ -12,7 +12,7 @@
 }
 
 .dashboard-card-divider {
-  border-top: 0.0625rem solid var(--kb-surface-container-high);
+  border-top: 0.0625rem solid var(--color-surface-container-high);
 }
 
 .dashboard-card-icon {
@@ -35,8 +35,8 @@
 .disabled-setting-card .tooltip-text {
   visibility: hidden !important;
   position: absolute;
-  background-color: var(--kb-neutral-700);
-  color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-700);
+  color: var(--color-neutral-0);
   text-align: center;
   padding: 5px 10px;
   border-radius: 4px;
@@ -44,7 +44,7 @@
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
-  font-size: 12px;
+  font-size: var(--font-size-12);
   z-index: 1000;
   margin-bottom: 5px;
   opacity: 0 !important;

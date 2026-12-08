@@ -7,7 +7,7 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .kaui-audit-logs-index .audit-logs-table th,
@@ -17,10 +17,10 @@
 }
 
 .kaui-audit-logs-index .audit-logs .audit-logs-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -31,16 +31,16 @@
 
 .kaui-audit-logs-index .audit-logs .audit-logs-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .kaui-audit-logs-index .audit-logs .audit-logs-table tr td:not(:first-child) a {
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   text-decoration: none !important;
 }
 
@@ -48,11 +48,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-primary-25);
-  border: 0.0625rem solid var(--kb-primary-50);
-  color: var(--kb-primary);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-primary-25);
+  border: 0.0625rem solid var(--color-primary-50);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
@@ -60,11 +60,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-error-25);
-  border: 0.0625rem solid var(--kb-error-50);
-  color: var(--kb-error-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-error-25);
+  border: 0.0625rem solid var(--color-error-50);
+  color: var(--color-error-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
@@ -72,11 +72,11 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-success-25);
-  border: 0.0625rem solid var(--kb-success-50);
-  color: var(--kb-success-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-success-25);
+  border: 0.0625rem solid var(--color-success-50);
+  color: var(--color-success-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
@@ -84,25 +84,25 @@
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-warning-25);
-  border: 0.0625rem solid var(--kb-warning-50);
-  color: var(--kb-warning-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-warning-25);
+  border: 0.0625rem solid var(--color-warning-50);
+  color: var(--color-warning-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
 .kaui-audit-logs-index .audit-logs tbody tr td:nth-child(2) {
-  font-weight: 600 !important;
+  font-weight: var(--font-weight-semibold) !important;
 }
 
 .kaui-audit-logs-index .audit-logs .audit-logs-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .kaui-audit-logs-index .audit-logs table.dataTable {
@@ -113,13 +113,13 @@
   .audit-logs
   .pagination
   a:not(:first-child):not(:last-child) {
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   display: flex;
   align-items: center;
   padding: 0.5rem 1rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
@@ -127,8 +127,8 @@
   .audit-logs
   .pagination
   a:not(:first-child):not(:last-child).btn-primary {
-  color: var(--kb-on-surface-secondary);
-  background-color: var(--kb-surface-container) !important;
+  color: var(--color-on-surface-secondary);
+  background-color: var(--color-surface-container) !important;
   border: 0 !important;
 }
 
@@ -136,9 +136,9 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: "Inter", sans-serif;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-family: var(--font-product);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
 }
 
 .kaui-audit-logs-index .audit-logs .dataTables_paginate span .paginate_button {
@@ -147,22 +147,22 @@
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
   text-decoration: none;
   border: 0 !important;
 }
 
 .kaui-audit-logs-index .audit-logs .dataTables_paginate .paginate_button:hover {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
 }
 
 .kaui-audit-logs-index
   .audit-logs
   .dataTables_paginate
   .paginate_button.current {
-  background-color: var(--kb-surface-container) !important;
+  background-color: var(--color-surface-container) !important;
   border-radius: 0.375rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-audit-logs-index .audit-logs .dataTables_paginate .paginate_button.last,
@@ -170,11 +170,11 @@
   .audit-logs
   .dataTables_paginate
   .paginate_button.previous {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 0.5rem 0.875rem;
-  color: var(--kb-neutral-600);
+  color: var(--color-neutral-600);
 }
 
 .kaui-audit-logs-index .audit-logs #audit-logs-table_filter {
@@ -187,12 +187,12 @@
   width: 20rem;
   height: 2.2rem;
   padding: 0.3rem 1rem;
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.375rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   outline: none;
 }
 
@@ -210,10 +210,10 @@
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -221,10 +221,10 @@
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -267,10 +267,10 @@
 }
 
 .kaui-audit-logs-index .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .kaui-audit-logs-index .close-button {
@@ -289,7 +289,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -315,10 +315,10 @@
 }
 
 .kaui-audit-logs-index .field-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   margin-top: -1.25rem;
   min-width: 9.59375rem;
 }
@@ -375,14 +375,14 @@
 .kaui-audit-logs-index #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .kaui-audit-logs-index .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
 }
 
@@ -412,7 +412,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
