@@ -23,7 +23,7 @@
       <li>
         <%= link_to item[:path], class: "dropdown-item d-flex align-items-center gap-2", data: (item[:data] || {}), method: item[:method] do %>
           <%= image_tag(item[:icon], alt: "#{item[:label]} Icon", size: "16x16") if item[:icon].present? %>
-          <span class="text-black-700 fs-6 text-normal" style="font-weight: 500; font-size: 0.875rem !important; line-height: 1.25rem;"><%= item[:label] %></span>
+          <span class="text-black-700 fs-6 text-normal" style="font-weight: var(--font-weight-medium); font-size: var(--font-size-14) !important; line-height: var(--line-height-20);"><%= item[:label] %></span>
         <% end %>
       </li>
     <% end %>

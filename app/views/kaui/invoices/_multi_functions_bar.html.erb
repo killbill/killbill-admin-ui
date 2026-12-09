@@ -153,7 +153,7 @@
                   <label for="dropdown-toggle" class="chip-input-box position-relative" style="position: relative; overflow: hidden;">
                     <div class="chip-list" id="selected-fields-chips">
                       <%# This will be dynamically populated with chips for selected fields %>
-                      <span class="chip" style="color: #999;">No fields selected</span>
+                      <span class="chip" style="color: var(--color-on-surface-quaternary);">No fields selected</span>
                       <svg width="16" height="16" class="position-absolute" style="top: 0.625rem; right: 0.625rem;" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M4 6L8 10L12 6" stroke="#A4A7AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                       </svg>
@@ -508,7 +508,7 @@ $(document).ready(function() {
       
       if (selectedFields.length === 0) {
         $chipList.html(`
-          <span class="chip" style="color: #999;">No fields selected</span>
+          <span class="chip" style="color: var(--color-on-surface-quaternary);">No fields selected</span>
           <svg width="16" height="16" class="position-absolute" style="top: 0.625rem; right: 0.625rem;" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M4 6L8 10L12 6" stroke="#A4A7AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>

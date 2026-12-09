@@ -56,11 +56,11 @@
         </div>
         <div id="phase_overrides_rows"></div>
         <button type="button" id="add_phase_override" class="btn w-100 mt-2 align-items-center justify-content-center gap-1"
-          style="border: 1px dashed #d0d5dd; background: white; color: #2563eb; font-size: 14px;">
-          <span style="font-size: 16px; line-height: 1;">+</span> Add another phase
+          style="border: 1px dashed var(--color-outline-secondary); background: var(--color-neutral-0); color: var(--color-primary); font-size: var(--font-size-14);">
+          <span style="font-size: var(--font-size-16); line-height: 1;">+</span> Add another phase
         </button>
         <script type="application/json" id="plan_phases_data"><%= raw json_escape((@plan_phases || {}).to_json) %></script>
-        <style>.phase-override-remove:hover svg path { stroke: #D92D20; }</style>
+        <style>.phase-override-remove:hover svg path { stroke: var(--color-error); }</style>
         <template id="phase_override_row_template">
           <div class="phase-override-row d-flex align-items-center mb-2 gap-2">
             <select name="price_overrides[][phase_type]" class="form-control phase-override-type" style="flex: 1;"></select>

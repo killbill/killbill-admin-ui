@@ -44,7 +44,7 @@ table.invoice-totals tr {
 }
 
 table.invoice-totals tr:last-of-type {
-  background-color: var(--kb-primary-50);
+  background-color: var(--color-primary-50);
 }
 
 .invoice-date {
@@ -52,7 +52,7 @@ table.invoice-totals tr:last-of-type {
   margin-bottom: 0.3125rem;
   font-weight: 700;
   text-transform: uppercase;
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
   padding: 0.3125rem 1.875rem;
 }
 
@@ -70,7 +70,7 @@ table.invoice-totals tr:last-of-type {
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .invoice-index .invoices-table {
@@ -83,10 +83,10 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .invoices .invoices-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -98,11 +98,11 @@ table.invoice-totals tr:last-of-type {
 
 .invoice-index .invoices .invoices-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
   position: relative;
 }
@@ -156,7 +156,7 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .invoices .invoices-table tr td:not(:first-child) a {
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   text-decoration: none !important;
 }
 
@@ -166,11 +166,11 @@ table.invoice-totals tr:last-of-type {
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-success-25);
-  border: 0.0625rem solid var(--kb-success-50);
-  color: var(--kb-success-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-success-25);
+  border: 0.0625rem solid var(--color-success-50);
+  color: var(--color-success-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -191,11 +191,11 @@ table.invoice-totals tr:last-of-type {
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-error-25);
-  border: 0.0625rem solid var(--kb-error-50);
-  color: var(--kb-error-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-error-25);
+  border: 0.0625rem solid var(--color-error-50);
+  color: var(--color-error-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -216,11 +216,11 @@ table.invoice-totals tr:last-of-type {
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-surface-container-low);
-  border: 0.0625rem solid var(--kb-surface-container);
-  color: var(--kb-on-surface-secondary);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-surface-container-low);
+  border: 0.0625rem solid var(--color-surface-container);
+  color: var(--color-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -228,28 +228,28 @@ table.invoice-totals tr:last-of-type {
 .invoice-index .invoices .invoices-table .category-bedge {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-surface-container) !important;
+  border: 0.0625rem solid var(--color-surface-container) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-secondary) !important;
-  background-color: var(--kb-surface-container-low);
+  color: var(--color-on-surface-secondary) !important;
+  background-color: var(--color-surface-container-low);
   text-transform: capitalize;
 }
 
 .invoice-index .invoices .invoices-table .phase-type {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-primary-50) !important;
+  border: 0.0625rem solid var(--color-primary-50) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-primary) !important;
-  background-color: var(--kb-primary-25);
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-25);
   text-transform: capitalize;
 }
 
@@ -258,16 +258,16 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .invoices .invoices-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.75rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .invoice-index .invoices .search table th:first-of-type, .search table td:first-of-type {
-  font-weight: 500 !important;
+  font-weight: var(--font-weight-medium) !important;
 }
 
 .invoice-index .invoices .cancel-menu ul {
@@ -281,15 +281,15 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .invoices .cancel-menu li:hover {
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .invoice-index .invoices .cancel-menu li a {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20) !important;
   letter-spacing: 0 !important;
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
   text-transform: capitalize !important;
   text-decoration: none;
 }
@@ -298,13 +298,13 @@ table.invoice-totals tr:last-of-type {
   background-color: transparent !important;
   border: none !important;
   padding: 0 !important;
-  color: var(--kb-error) !important;
+  color: var(--color-error) !important;
   flex-direction: row-reverse;
   text-transform: capitalize;
   gap: 0.0625rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
   margin-left: 0.75rem;
   text-decoration: none;
@@ -322,29 +322,29 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .invoices .change-btn {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   margin-left: 0.75rem;
   text-decoration: none;
 }
 
 .invoice-index .invoices .pagination a:not(:first-child):not(:last-child) {
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   display: flex;
   align-items: center;
   padding: 0.5rem 1rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
 .invoice-index .invoices .pagination a:not(:first-child):not(:last-child).btn-primary {
-  color: var(--kb-on-surface-secondary);
-  background-color: var(--kb-surface-container) !important;
+  color: var(--color-on-surface-secondary);
+  background-color: var(--color-surface-container) !important;
   border: 0 !important;
 }
 
@@ -352,9 +352,9 @@ table.invoice-totals tr:last-of-type {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-family: var(--font-product);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
 }
 
 .invoice-index .invoices .dataTables_paginate span .paginate_button {
@@ -363,28 +363,28 @@ table.invoice-totals tr:last-of-type {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: var(--kb-on-surface-quaternary) !important; 
+  color: var(--color-on-surface-quaternary) !important; 
   text-decoration: none;
   border: 0 !important;
 }
 
 .invoice-index .invoices .dataTables_paginate .paginate_button:hover {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
 }
 
 .invoice-index .invoices .dataTables_paginate .paginate_button.current {
-  background-color: var(--kb-surface-container) !important;
+  background-color: var(--color-surface-container) !important;
   border-radius: 0.375rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .invoice-index .invoices .dataTables_paginate .paginate_button.last,
 .invoice-index .invoices .dataTables_paginate .paginate_button.previous {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 0.5rem 0.875rem;
-  color: var(--kb-neutral-600);
+  color: var(--color-neutral-600);
 }
 
 .invoice-index .dropdown-menu#column-visibility {
@@ -410,10 +410,10 @@ table.invoice-totals tr:last-of-type {
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -421,10 +421,10 @@ table.invoice-totals tr:last-of-type {
   float: right;
   margin-bottom: 0.625rem;
   margin-left: 0.625rem;
-  background-color: var(--kb-neutral-0);
-  color: var(--kb-neutral-900);
+  background-color: var(--color-neutral-0);
+  color: var(--color-neutral-900);
   text-transform: none;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   padding: 0.5rem 0.9375rem;
 }
 
@@ -445,14 +445,14 @@ table.invoice-totals tr:last-of-type {
   display: flex;
   gap: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 .invoice-index .label-group-item-manual:active {
-  background: var(--kb-surface-container-low);
+  background: var(--color-surface-container-low);
   cursor: grabbing;
 }
 
@@ -461,7 +461,7 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .label-group-item-manual:has(input[type="checkbox"]:checked) {
-  background-color: var(--kb-surface-container-low);
+  background-color: var(--color-surface-container-low);
   border-radius: 0.25rem;
   cursor: pointer !important;
 }
@@ -477,7 +477,7 @@ table.invoice-totals tr:last-of-type {
 
 .invoice-index .dropdown-menu.ui-sortable {
   scrollbar-width: thin;
-  scrollbar-color: var(--kb-outline-secondary) transparent;
+  scrollbar-color: var(--color-outline-secondary) transparent;
   border-radius: 0.375rem;
   border: 0.0625rem solid #00000014 !important;
   margin: 0.625rem 0 0;
@@ -489,7 +489,7 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .dropdown-menu.ui-sortable::-webkit-scrollbar-thumb {
-  background-color: var(--kb-outline-secondary);
+  background-color: var(--color-outline-secondary);
   border-radius: 0.1875rem;
 }
 
@@ -519,7 +519,7 @@ table.invoice-totals tr:last-of-type {
 
 .invoice-index .modal-footer {
   align-items: center;
-  border-top: 0.0625rem solid var(--kb-outline-primary);
+  border-top: 0.0625rem solid var(--color-outline-primary);
   display: flex;
   gap: 0.75rem;
   justify-content: space-between;
@@ -535,11 +535,11 @@ table.invoice-totals tr:last-of-type {
 
 .invoice-index .advanced-search-button {
   border-radius: 0.75rem;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-semibold);
   height: 2.75rem;
   justify-content: center;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   min-width: 7.75rem;
   padding: 0.625rem 1rem;
   text-transform: none;
@@ -551,46 +551,46 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .advanced-search-button-secondary {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-primary-container);
-  color: var(--kb-primary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-primary-container);
+  color: var(--color-primary);
 }
 
 .invoice-index .advanced-search-button-secondary:hover {
-  background: var(--kb-primary-25);
-  border-color: var(--kb-primary-200);
-  color: var(--kb-primary);
+  background: var(--color-primary-25);
+  border-color: var(--color-primary-200);
+  color: var(--color-primary);
 }
 
 .invoice-index .advanced-search-button-ghost {
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-secondary);
-  color: var(--kb-on-surface-secondary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-secondary);
+  color: var(--color-on-surface-secondary);
 }
 
 .invoice-index .advanced-search-button-ghost:hover {
-  background: var(--kb-surface-container-low);
-  border-color: var(--kb-on-surface-quaternary);
-  color: var(--kb-on-surface-primary);
+  background: var(--color-surface-container-low);
+  border-color: var(--color-on-surface-quaternary);
+  color: var(--color-on-surface-primary);
 }
 
 .invoice-index .advanced-search-button-primary {
-  background: var(--kb-primary-400);
-  border: 0.0625rem solid var(--kb-primary-400);
-  color: var(--kb-neutral-0);
+  background: var(--color-primary-400);
+  border: 0.0625rem solid var(--color-primary-400);
+  color: var(--color-neutral-0);
 }
 
 .invoice-index .advanced-search-button-primary:hover {
-  background: var(--kb-primary);
-  border-color: var(--kb-primary);
-  color: var(--kb-neutral-0);
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-neutral-0);
 }
 
 .invoice-index .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .invoice-index .close-button {
@@ -609,7 +609,7 @@ table.invoice-totals tr:last-of-type {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -635,10 +635,10 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .field-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   margin-top: -1.25rem;
   min-width: 9.59375rem;
 }
@@ -695,14 +695,14 @@ table.invoice-totals tr:last-of-type {
 .invoice-index #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .invoice-index .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
 }
 
@@ -719,8 +719,8 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-index .advanced-search-group {
-  background: var(--kb-primary-25);
-  border: 0.125rem solid var(--kb-primary-container);
+  background: var(--color-primary-25);
+  border: 0.125rem solid var(--color-primary-container);
   border-radius: 0.75rem;
   padding: 1rem;
 }
@@ -736,17 +736,17 @@ table.invoice-totals tr:last-of-type {
 
 .invoice-index .search-field + .search-field::before {
   align-self: center;
-  color: var(--kb-primary-400);
+  color: var(--color-primary-400);
   content: 'AND';
-  font-size: 0.875rem;
+  font-size: var(--font-size-14);
   font-weight: 700;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   padding: 0.75rem 0;
 }
 
 .invoice-index .advanced-search-rule-row {
   align-items: center;
-  background: var(--kb-neutral-0);
+  background: var(--color-neutral-0);
   border-radius: 0.75rem;
   display: grid;
   gap: 0.75rem;
@@ -772,19 +772,19 @@ table.invoice-totals tr:last-of-type {
 .invoice-index .advanced-search-add-rule {
   align-items: center;
   align-self: flex-start;
-  background: var(--kb-neutral-0);
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  background: var(--color-neutral-0);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.75rem;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   display: inline-flex;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   gap: 0.5rem;
   height: 2.75rem;
   padding: 0.625rem 1rem;
 }
 
 .invoice-index .advanced-search-add-rule:hover {
-  background: var(--kb-neutral-0);
+  background: var(--color-neutral-0);
 }
 
 .invoice-index .filter-bar-container {
@@ -806,7 +806,7 @@ table.invoice-totals tr:last-of-type {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -847,14 +847,14 @@ table.invoice-totals tr:last-of-type {
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .invoice-show .invoice .invoice-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -873,17 +873,17 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-show .invoice .invoice-table tr td:not(:first-child) a {
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   text-decoration: none !important;
 }
 
 .invoice-show .invoice .invoice-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
@@ -892,12 +892,12 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-show .invoice .invoice-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .invoice-show .payment-table th,
@@ -907,27 +907,27 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-show .payment-table tr td:not(:first-child) a {
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   text-decoration: none !important;
 }
 
 .invoice-show .payment-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem !important;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .invoice-show .payment-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .invoice-show .payment-table .alert-success {
@@ -936,11 +936,11 @@ table.invoice-totals tr:last-of-type {
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-success-25);
-  border: 0.0625rem solid var(--kb-success-50);
-  color: var(--kb-success-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-success-25);
+  border: 0.0625rem solid var(--color-success-50);
+  color: var(--color-success-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -952,14 +952,14 @@ table.invoice-totals tr:last-of-type {
 .invoice-show .payment-table .phase-type {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-primary-50) !important;
+  border: 0.0625rem solid var(--color-primary-50) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-primary) !important;
-  background-color: var(--kb-primary-25);
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-25);
   text-transform: capitalize;
 }
 
@@ -979,11 +979,11 @@ table.invoice-totals tr:last-of-type {
   gap: 0.125rem;
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-error-25);
-  border: 0.0625rem solid var(--kb-error-50);
-  color: var(--kb-error-hover);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-error-25);
+  border: 0.0625rem solid var(--color-error-50);
+  color: var(--color-error-hover);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   position: relative;
 }
@@ -999,18 +999,18 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-show .invoice-detail b {
-  font-weight: 600;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .invoice-show .invoice-detail p,
 .invoice-show .invoice-detail p a {
-  font-weight: 400;
-  font-size: 0.75rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-quaternary);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-quaternary);
   text-decoration: none;
 }
 
@@ -1024,19 +1024,19 @@ table.invoice-totals tr:last-of-type {
   padding: 0 !important;
   background-color: transparent !important;
   border: none !important;
-  color: var(--kb-primary) !important;
+  color: var(--color-primary) !important;
 }
 
 .invoice-show .invoice-totals p {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
   margin-bottom: 0.5rem !important;
 }
 
 .invoice-show .payment-link a {
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
   text-decoration: none !important;
 }
 
@@ -1064,18 +1064,18 @@ table.invoice-totals tr:last-of-type {
   gap: 0.25rem;
   margin-bottom: 0.25rem;
   align-items: center;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-neutral-700);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-neutral-700);
 }
 
 .invoice-show .label-group-item-manual:active {
-  background: var(--kb-surface-container-low);
+  background: var(--color-surface-container-low);
 }
 
 .invoice-show .label-group-item-manual:has(input[type="checkbox"]:checked) {
-  background-color: var(--kb-surface-container-low);
+  background-color: var(--color-surface-container-low);
   border-radius: 0.25rem;
   cursor: pointer !important;
 }
@@ -1085,7 +1085,7 @@ table.invoice-totals tr:last-of-type {
 }
 
 .invoice-show .tag-as-select-box::-webkit-scrollbar-thumb {
-  background-color: var(--kb-outline-secondary);
+  background-color: var(--color-outline-secondary);
   border-radius: 0.1875rem;
 }
 
@@ -1103,11 +1103,11 @@ table.invoice-totals tr:last-of-type {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1rem 0;
   margin-bottom: 1.5rem;
 }
@@ -1116,7 +1116,7 @@ table.invoice-totals tr:last-of-type {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1131,19 +1131,19 @@ table.invoice-totals tr:last-of-type {
 /* app/views/kaui/invoice_items/_edit_form.html.erb */
 
 .adjust-invoice-item-modal .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .adjust-invoice-item-modal .question-circle {
-    color: var(--kb-on-surface-quaternary);
-    font-size: 1rem;
+    color: var(--color-on-surface-quaternary);
+    font-size: var(--font-size-16);
     width: 1rem;
     height: 1rem;
     display: inline-block;
-    line-height: 1rem;
+    line-height: var(--line-height-16);
     text-align: center;
 }
 
@@ -1182,10 +1182,10 @@ table.invoice-totals tr:last-of-type {
 }
 
 .adjust-invoice-item-modal .checkbox label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -1198,20 +1198,20 @@ table.invoice-totals tr:last-of-type {
 
 .adjust-invoice-item-modal .form-group.d-flex .currency-group .currency {
   border-left: 0 !important;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0 0.375rem 0.375rem 0 !important;
   padding: 0.375rem 0.75rem;
-  font-weight: 400;
-  font-size: 1rem;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-16);
   line-height: 1.5rem;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
 }
 
 .adjust-invoice-item-modal .help-block {
   margin: 0;
-  font-weight: 400;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-tertiary);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-tertiary);
 }
 

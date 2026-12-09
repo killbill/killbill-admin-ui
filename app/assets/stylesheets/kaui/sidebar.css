@@ -5,14 +5,14 @@
   flex-direction: column;
   padding: 0;
   width: 8.4375rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
 }
 
 .account-sidebar-area .container p {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -22,31 +22,31 @@
   gap: 0.5rem;
   padding: 0.5rem;
   text-decoration: none;
-  color: var(--kb-on-surface-quaternary);
-  font-size: 0.875rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-14);
   border-radius: 0.5rem;
-  font-weight: 500;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-20);
 }
 
 .account-sidebar-area .container a.current {
-  background-color: var(--kb-primary-25);
-  color: var(--kb-primary);
+  background-color: var(--color-primary-25);
+  color: var(--color-primary);
 }
 
 .account-sidebar-area .container a .icon {
-  font-size: 1rem;
+  font-size: var(--font-size-16);
   width: 1.25rem;
   text-align: center;
 }
 
 .account-sidebar-area .container span.label.label-danger {
   margin-left: 1rem;
-  color: var(--kb-neutral-0);
-  background: var(--kb-error-pressed);
+  color: var(--color-neutral-0);
+  background: var(--color-error-pressed);
   padding: 0.125rem 0.5rem;
   border-radius: 0.25rem;
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
   display: inline-block;
   margin-top: 0.625rem;
 }
@@ -66,14 +66,14 @@
   flex-direction: column;
   padding: 0;
   width: 9rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
 }
 
 .setting-sidebar-area .container p {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -83,31 +83,31 @@
   gap: 0.5rem;
   padding: 0.5rem;
   text-decoration: none;
-  color: var(--kb-on-surface-quaternary);
-  font-size: 0.875rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-14);
   border-radius: 0.5rem;
-  font-weight: 500;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-20);
 }
 
 .setting-sidebar-area .container a.current {
-  background-color: var(--kb-primary-25);
-  color: var(--kb-primary);
+  background-color: var(--color-primary-25);
+  color: var(--color-primary);
 }
 
 .setting-sidebar-area .container a .icon {
-  font-size: 1rem;
+  font-size: var(--font-size-16);
   width: 1.25rem;
   text-align: center;
 }
 
 .setting-sidebar-area .container span.label.label-danger {
   margin-left: 1rem;
-  color: var(--kb-neutral-0);
-  background: var(--kb-error-pressed);
+  color: var(--color-neutral-0);
+  background: var(--color-error-pressed);
   padding: 0.125rem 0.5rem;
   border-radius: 0.25rem;
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
   display: inline-block;
   margin-top: 0.625rem;
 }

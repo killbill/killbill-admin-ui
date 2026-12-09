@@ -27,14 +27,14 @@
   .home #home_searchform #search {
     line-height: 2.0625rem;
     padding: 0 0.625rem;
-    font-size: 1rem;
+    font-size: var(--font-size-16);
     width: 13.75rem;
     height: 2.1875rem;
   }
 }
 
 .home #home_searchform input[type="submit"] {
-  background: var(--kb-primary) url("kaui/search_white.png") no-repeat center center;
+  background: var(--color-primary) url("kaui/search_white.png") no-repeat center center;
   height: 3.125rem;
   padding: 0 1.25rem;
   text-indent: 6249.99375rem;
@@ -63,7 +63,7 @@
   height: 16.25rem;
   padding: 2.1875rem 7.5rem 6.25rem 1.875rem;
   font-size: 1.125rem;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   display: block;
   position: fixed;
   bottom: 0;
@@ -79,7 +79,7 @@
     bottom: initial;
     width: 18.75rem;
     background-size: 18.75rem auto;
-    font-size: 1rem;
+    font-size: var(--font-size-16);
     padding: 1.25rem 7.5rem 6.875rem 2.5rem;
     top: 3.125rem;
     height: 13.75rem;

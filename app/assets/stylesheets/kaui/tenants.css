@@ -1,19 +1,19 @@
 .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-tenant-select .choose-tenant-title {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1rem 0;
   margin-bottom: 1.5rem;
 }
@@ -22,7 +22,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -35,10 +35,10 @@
 }
 
 .kaui-tenant-select .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-tenant-select select#kb_tenant_id {
@@ -49,13 +49,13 @@
   height: 2.5rem;
   width: 100%;
   padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-regular);
   line-height: 1.5;
-  color: var(--kb-neutral-800);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-neutral-800);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
   background-image: url("data:image/svg+xml;utf8,<svg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M4 6L8 10L12 6' stroke='%23A4A7AE' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
@@ -68,7 +68,7 @@
 .kaui-tenant-select select#kb_tenant_id:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 /* app/views/kaui/admin_tenants/index.html.erb */
@@ -78,14 +78,14 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .admin-tenant-details .admin-tenant-details-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -96,21 +96,21 @@
 
 .admin-tenant-details table th {
   padding: 0.375rem 0.75rem !important;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .admin-tenant-details table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 /* app/views/kaui/admin_tenants/new.html.erb */
@@ -119,11 +119,11 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -131,7 +131,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -144,10 +144,10 @@
 }
   
 .add-new-tenant-details .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .add-new-tenant-details .form-group .form-control {
@@ -168,34 +168,34 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
   padding-bottom: 1rem;
 }
 
 .useful-links-container .useful-links-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin: 0;
 }
 
 .useful-links-container .useful-links b {
   display: block;
   margin-bottom: 0.25rem;
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
 .useful-links-container .useful-links p {
   display: block;
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 400;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
@@ -209,13 +209,13 @@
 }
 
 .useful-links-container .useful-links li a {
-  font-weight: 400;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   text-decoration: underline;
   text-decoration-style: solid;
   text-decoration-skip-ink: auto;
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
 }
 
 /* app/views/kaui/admin_tenants/_tenant_details.html.erb */
@@ -230,34 +230,34 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
   padding-bottom: 1rem;
 }
 
 .tenant-details-container .tenant-details-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin: 0;
 }
 
 .tenant-details-container .tenant-details b {
   display: block;
   margin-bottom: 0.25rem;
-  color: var(--kb-on-surface-secondary) !important;
-  font-weight: 600;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary) !important;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
 .tenant-details-container .tenant-details p {
   display: block;
-  color: var(--kb-on-surface-quaternary) !important;
-  font-weight: 400;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-quaternary) !important;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20);
   text-align: left;
 }
 
@@ -279,14 +279,14 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .admin-tenant-show .allowed-users-container .allowed-users-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -295,16 +295,16 @@
   background-color: transparent !important;
   border: none !important;
   text-decoration: none !important;
-  color: var(--kb-error) !important;
-  font-weight: 500;
+  color: var(--color-error) !important;
+  font-weight: var(--font-weight-medium);
   padding-right: 0.5rem !important; 
-  font-size: 0.875rem; 
+  font-size: var(--font-size-14); 
   line-height: 1.125rem;  
 }
 
 .admin-tenant-show .card {
-  background: var(--kb-surface-container-low);
-  border: 0.0625rem solid var(--kb-outline-primary);
+  background: var(--color-surface-container-low);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
 }
 
@@ -323,26 +323,26 @@
 
 .admin-tenant-show table th {
   padding: 0.375rem 0.75rem !important; 
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .admin-tenant-show table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .admin-tenant-show .nav-tabs-details .nav-link.active {
-  border-bottom: 0.125rem solid var(--kb-primary) !important; 
-  color: var(--kb-primary) !important;
+  border-bottom: 0.125rem solid var(--color-primary) !important; 
+  color: var(--color-primary) !important;
   border-top: none !important;
   border-left: none !important;
   border-right: none !important;
@@ -354,11 +354,11 @@
   border-left: none !important;
   border-right: none !important;
   padding: 0.25rem 0 0.75rem 0.25rem !important;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   margin-right: 0.75rem !important;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important; 
-  line-height: 1.25rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important; 
+  line-height: var(--line-height-20) !important;
 }
 
 /* app/views/kaui/admin_tenants/_add_allowed_user_modal.html.erb */
@@ -371,10 +371,10 @@
 
 .addAllowedUserModal .control-label {
   margin-top: -1.25rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .addAllowedUserModal .modal-body {
@@ -390,10 +390,10 @@
 }
 
 .addAllowedUserModal .modal-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
 }
 
 .addAllowedUserModal .close-button {
@@ -412,7 +412,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -438,10 +438,10 @@
 }
 
 .addAllowedUserModal .field-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   margin-top: -1.25rem;
   min-width: 9.59375rem;
 }
@@ -498,14 +498,14 @@
 .addAllowedUserModal #search-labels-container .label {
   margin-left: 0.3125rem;
   margin-bottom: 0.3125rem;
-  color: var(--kb-neutral-0);
+  color: var(--color-neutral-0);
 }
 
 .addAllowedUserModal .col-form-label {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   padding: 0;
 }
 
@@ -535,7 +535,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -575,14 +575,14 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .existing-overdue-config-for-tenants-container .existing-overdue-config-for-tenants-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -593,7 +593,7 @@
 }
 
 .existing-overdue-config-for-tenants-container table.existing-overdue-config-for-tenants-table tbody tr {
-  border-bottom: 0.0625rem solid var(--kb-outline-primary) !important;
+  border-bottom: 0.0625rem solid var(--color-outline-primary) !important;
 }
 
 .existing-overdue-config-for-tenants-container table.existing-overdue-config-for-tenants-table ul {
@@ -607,23 +607,23 @@
 
 .existing-overdue-config-for-tenants-container table.existing-overdue-config-for-tenants-table th {
   padding: 0.375rem 0.75rem !important;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .existing-overdue-config-for-tenants-container table.existing-overdue-config-for-tenants-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
   padding: 0.3125rem 0.75rem !important;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 /* app/views/kaui/admin_tenants/_form_invoice_template.erb */
@@ -635,10 +635,10 @@
 }
 
 .form-invoice-template .checkbox label span {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 /* app/views/kaui/admin_tenants/_form_invoice_translation.erb */
@@ -653,14 +653,14 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .existing-invoice-translations-container .existing-invoice-translations-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -671,27 +671,27 @@
 }
 
 .existing-invoice-translations-container table.existing-invoice-translations-table tbody tr {
-  border-bottom: 0.0625rem solid var(--kb-outline-primary) !important;
+  border-bottom: 0.0625rem solid var(--color-outline-primary) !important;
 }
 
 .existing-invoice-translations-container table.existing-invoice-translations-table th {
   padding: 0.375rem 0.75rem !important;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .existing-invoice-translations-container table.existing-invoice-translations-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   line-height: 1.125rem !important;
   text-align: start;
   padding: 0.3125rem 0.75rem !important;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 /* app/views/kaui/admin_tenants/_show_catalog_simple.erb */
@@ -714,25 +714,25 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .show-catalog-simple .existing-plans-container .existing-plans-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
 .show-catalog-simple .select-catalog-version select {
   height: 2.125rem;
-  font-size: 1rem;
+  font-size: var(--font-size-16);
   line-height: 1.5;
-  color: var(--kb-on-surface-secondary);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-on-surface-secondary);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   margin-top: 0.0625rem;
   -webkit-appearance: none;
@@ -745,10 +745,10 @@
 }
 
 .show-catalog-simple .select-catalog-version b {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .show-catalog-simple .select-catalog-version select:focus {
@@ -764,13 +764,13 @@
 
 .show-catalog-simple table.existing-plans-table select {
   height: 1.375rem;
-  font-weight: 500;
-  font-size: 0.75rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
-  color: var(--kb-on-surface-secondary);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-on-surface-secondary);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   -webkit-appearance: none;
   -moz-appearance: none;
@@ -788,59 +788,59 @@
 
 .show-catalog-simple table.existing-plans-table th {
   padding: 0.375rem 0.75rem !important;
-  font-weight: 500 !important;
-  font-size: 0.75rem;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .show-catalog-simple table.existing-plans-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .show-catalog-simple .currency-button {
   padding: 0 !important;
   background-color: transparent !important;
   border: none !important;
-  color: var(--kb-primary) !important;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  color: var(--color-primary) !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
 }
 
 .show-catalog-simple .selected_catalog .category {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-primary-50) !important;
+  border: 0.0625rem solid var(--color-primary-50) !important;
   border-radius: 39.0586rem;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-primary) !important;
-  background-color: var(--kb-primary-25);
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-25);
   text-transform: capitalize;
 }
 
 .show-catalog-simple .selected_catalog .phase-duration {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-success-50) !important;
+  border: 0.0625rem solid var(--color-success-50) !important;
   border-radius: 39.0586rem;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-success-hover) !important;
-  background-color: var(--kb-success-25);
+  color: var(--color-success-hover) !important;
+  background-color: var(--color-success-25);
   text-transform: capitalize;
 }
 
@@ -850,11 +850,11 @@
   background-color: transparent !important;
   border: none !important;
   text-decoration: none !important;
-  color: var(--kb-error) !important;
-  font-weight: 500;
+  color: var(--color-error) !important;
+  font-weight: var(--font-weight-medium);
   padding-right: 0.3125rem !important;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   margin-left: 1rem;
 }
 
@@ -870,14 +870,14 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .show-catalog-xml .catalog-container .catalog-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
@@ -889,31 +889,31 @@
 
 .show-catalog-xml table th {
   padding: 0.375rem 0.75rem !important;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .show-catalog-xml table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .show-catalog-xml .currency-button {
   padding: 0 !important;
   background-color: transparent !important;
   border: none !important;
-  color: var(--kb-primary) !important;
-  font-weight: 500 !important;
-  font-size: 0.75rem !important;
+  color: var(--color-primary) !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12) !important;
   line-height: 1.125rem !important;
 }
 
@@ -923,11 +923,11 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -935,7 +935,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -948,19 +948,19 @@
 }
 
 .kaui-new-catalog .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-new-catalog .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -989,13 +989,13 @@
   height: 2.5rem;
   width: 100%;
   padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-regular);
   line-height: 1.5;
-  color: var(--kb-neutral-800);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-neutral-800);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
   background-image: url("data:image/svg+xml;utf8,<svg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M4 6L8 10L12 6' stroke='%23A4A7AE' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
@@ -1008,7 +1008,7 @@
 .kaui-new-catalog select:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .kaui-new-catalog .additional-base-products select {
@@ -1016,13 +1016,13 @@
   height: 7.5rem;
   width: 100%;
   padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-regular);
   line-height: 1.5;
-  color: var(--kb-neutral-800);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-neutral-800);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
@@ -1030,17 +1030,17 @@
 .kaui-new-catalog .additional-base-products select:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .kaui-new-catalog .toggle-segment {
   display: flex;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   width: fit-content;
   border-radius: 0.375rem;
   overflow: hidden;
-  font-size: 0.875rem;
+  font-size: var(--font-size-14);
 }
 
 .kaui-new-catalog .toggle-segment .toggle-option {
@@ -1048,11 +1048,11 @@
   align-items: center;
   padding: 0.625rem 1rem;
   cursor: pointer;
-  color: var(--kb-on-surface-secondary);
-  border-right: 0.0625rem solid var(--kb-outline-secondary);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary);
+  border-right: 0.0625rem solid var(--color-outline-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   text-decoration: none;
   position: relative;
   gap: 0;
@@ -1066,14 +1066,14 @@
   display: none;
   width: 0.5rem;
   height: 0.5rem;
-  background-color: var(--kb-success-pressed);
+  background-color: var(--color-success-pressed);
   border-radius: 50%;
 }
 
 .kaui-new-catalog .toggle-segment .toggle-option.active-btn {
-  background-color: var(--kb-surface-container-low);
-  font-weight: 600;
-  color: var(--kb-neutral-700);
+  background-color: var(--color-surface-container-low);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-700);
   gap: 1rem;
 }
 
@@ -1082,40 +1082,40 @@
 }
 
 .kaui-new-catalog .upload-status {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.75rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 1rem 1.5rem;
   margin-top: 1rem;
 }
 
 .kaui-new-catalog .upload-status-box {
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.75rem;
   padding: 1rem 1.25rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
 }
 
 .kaui-new-catalog #fileName {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .kaui-new-catalog .upload-content p {
   margin: 0;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
 }
 
 .kaui-new-catalog .upload-content .highlight {
-  color: var(--kb-primary);
-  font-weight: 500;
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 
 .kaui-new-catalog .file-icon .badge {
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
   padding: 0.25rem 0.375rem;
 }
 
@@ -1125,11 +1125,11 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -1137,7 +1137,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1152,11 +1152,11 @@
 .kaui-new-overdue-config .toggle-segment {
   display: flex;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   width: fit-content;
   border-radius: 0.375rem;
   overflow: hidden;
-  font-size: 0.875rem;
+  font-size: var(--font-size-14);
 }
 
 .kaui-new-overdue-config .toggle-segment .toggle-option {
@@ -1164,11 +1164,11 @@
   align-items: center;
   padding: 0.625rem 1rem;
   cursor: pointer;
-  color: var(--kb-on-surface-secondary);
-  border-right: 0.0625rem solid var(--kb-outline-secondary);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary);
+  border-right: 0.0625rem solid var(--color-outline-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   text-decoration: none;
   position: relative;
   gap: 0;
@@ -1182,14 +1182,14 @@
   display: none;
   width: 0.5rem;
   height: 0.5rem;
-  background-color: var(--kb-success-pressed);
+  background-color: var(--color-success-pressed);
   border-radius: 50%;
 }
 
 .kaui-new-overdue-config .toggle-segment .toggle-option.active-btn {
-  background-color: var(--kb-surface-container-low);
-  font-weight: 600;
-  color: var(--kb-neutral-700);
+  background-color: var(--color-surface-container-low);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-700);
   gap: 1rem;
 }
 
@@ -1198,20 +1198,20 @@
 }
 
 .kaui-new-overdue-config .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-new-overdue-config .new-overdue-states-button {
   padding: 0 !important;
   background-color: transparent !important;
   border: none !important;
-  color: var(--kb-primary) !important;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-primary) !important;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   margin: 1rem 0;
 }
 
@@ -1224,9 +1224,9 @@
   padding: 0 !important;
   background-color: transparent !important;
   border: none !important;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
 }
 
 .kaui-new-overdue-config .close-button img {
@@ -1246,13 +1246,13 @@
   height: 2.5rem;
   width: 100%;
   padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-regular);
   line-height: 1.5;
-  color: var(--kb-neutral-800);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-neutral-800);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
   background-image: url('data:image/svg+xml;utf8,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6L8 10L12 6" stroke="%23A4A7AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
@@ -1269,23 +1269,23 @@
 
 .kaui-new-overdue-config table.existing-overdue-config-for-tenants th {
   padding: 0 0.5rem !important;
-  font-weight: 500 !important;
-  font-size: 0.75rem;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
   max-width: 8.5625rem !important;
 }
 
 .kaui-new-overdue-config table.existing-overdue-config-for-tenants td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 0.3125rem 0.75rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   max-width: 8.5625rem !important;
 }
 
@@ -1299,13 +1299,13 @@
   display: block;
   height: 2.5rem;
   padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-regular);
   line-height: 1.5;
-  color: var(--kb-neutral-800);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-neutral-800);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
@@ -1313,13 +1313,13 @@
 .kaui-new-overdue-config table.existing-overdue-config-for-tenants td input:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .kaui-new-overdue-config select:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 /* app/views/kaui/admin_tenants/new_plan_currency.html.erb */
@@ -1328,11 +1328,11 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-primary);
+  color: var(--color-on-surface-primary);
   padding: 1.5rem 0;
 }
 
@@ -1340,7 +1340,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   width: 2.5rem;
   height: 2.5rem;
@@ -1353,19 +1353,19 @@
 }
 
 .catalog-simple-new-plan-currency .control-label {
-  font-size: 0.875rem !important;
-  font-weight: 500 !important;
-  line-height: 1.25rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-20) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .catalog-simple-new-plan-currency .question-circle {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 1rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-16);
   width: 1rem;
   height: 1rem;
   display: inline-block;
-  line-height: 1rem;
+  line-height: var(--line-height-16);
   text-align: center;
 }
 
@@ -1393,13 +1393,13 @@
   height: 2.5rem;
   width: fit-content;
   padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-regular);
   line-height: 1.5;
-  color: var(--kb-neutral-800);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-neutral-800);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-left: none;
   border-radius: 0 0.375rem 0.375rem 0 !important;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
@@ -1413,12 +1413,12 @@
 .catalog-simple-new-plan-currency select:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .catalog-simple-new-plan-currency .amount-input {
   height: 2.5rem;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-right: none;
   border-radius: 0.375rem 0 0 0.375rem !important;
 }
@@ -1428,13 +1428,13 @@
   height: 7.5rem;
   width: 100%;
   padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-regular);
   line-height: 1.5;
-  color: var(--kb-neutral-800);
-  background-color: var(--kb-neutral-0);
+  color: var(--color-neutral-800);
+  background-color: var(--color-neutral-0);
   background-clip: padding-box;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
@@ -1442,17 +1442,17 @@
 .catalog-simple-new-plan-currency .additional-base-products select:focus {
   box-shadow: none;
   outline: none;
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .catalog-simple-new-plan-currency .toggle-segment {
   display: flex;
   align-items: center;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   width: fit-content;
   border-radius: 0.375rem;
   overflow: hidden;
-  font-size: 0.875rem;
+  font-size: var(--font-size-14);
 }
 
 .catalog-simple-new-plan-currency .toggle-segment .toggle-option {
@@ -1460,11 +1460,11 @@
   align-items: center;
   padding: 0.625rem 1rem;
   cursor: pointer;
-  color: var(--kb-on-surface-secondary);
-  border-right: 0.0625rem solid var(--kb-outline-secondary);
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  color: var(--color-on-surface-secondary);
+  border-right: 0.0625rem solid var(--color-outline-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   text-decoration: none;
   position: relative;
   gap: 0;
@@ -1478,14 +1478,14 @@
   display: none;
   width: 0.5rem;
   height: 0.5rem;
-  background-color: var(--kb-success-pressed);
+  background-color: var(--color-success-pressed);
   border-radius: 50%;
 }
 
 .catalog-simple-new-plan-currency .toggle-segment .toggle-option.active-btn {
-  background-color: var(--kb-surface-container-low);
-  font-weight: 600;
-  color: var(--kb-neutral-700);
+  background-color: var(--color-surface-container-low);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-700);
   gap: 1rem;
 }
 
@@ -1494,39 +1494,39 @@
 }
 
 .catalog-simple-new-plan-currency .upload-status {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.75rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 1rem 1.5rem;
   margin-top: 1rem;
 }
 
 .catalog-simple-new-plan-currency .upload-status-box {
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   border-radius: 0.75rem;
   padding: 1rem 1.25rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
 }
 
 .catalog-simple-new-plan-currency #fileName {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
 }
 
 .catalog-simple-new-plan-currency .upload-content p {
   margin: 0;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
 }
 
 .catalog-simple-new-plan-currency .upload-content .highlight {
-  color: var(--kb-primary);
-  font-weight: 500;
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 
 .catalog-simple-new-plan-currency .file-icon .badge {
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
   padding: 0.25rem 0.375rem;
 }

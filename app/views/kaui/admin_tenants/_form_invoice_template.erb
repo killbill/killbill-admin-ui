@@ -17,7 +17,7 @@
                 onclick: '$(this).toggleClass("active"); $(this).next("pre").toggle(); return false;'
               }
             } %>
-            <pre class="mb-0 mt-2 p-2 bg-light" style="display: none; max-height: 400px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; font-family: monospace; font-size: 12px;"><%= html_escape(@invoice_template) %></pre>
+            <pre class="mb-0 mt-2 p-2 bg-light" style="display: none; max-height: 400px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; font-family: monospace; font-size: var(--font-size-12);"><%= html_escape(@invoice_template) %></pre>
           </div>
         </div>
       <% end %>

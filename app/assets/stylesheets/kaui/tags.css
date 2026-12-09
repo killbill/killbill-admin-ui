@@ -1,5 +1,5 @@
 .tag-bar {
-  border-bottom: 0.0625rem solid var(--kb-outline-secondary);
+  border-bottom: 0.0625rem solid var(--color-outline-secondary);
   margin-bottom: 0;
   position: relative;
 }
@@ -19,7 +19,7 @@
   padding: 0.3125rem 1.25rem;
   text-align: center;
   display: block;
-  border-right: 0.0625rem solid var(--kb-outline-secondary);
+  border-right: 0.0625rem solid var(--color-outline-secondary);
 }
 
 @media (max-width: 48rem) {
@@ -30,13 +30,13 @@
 
 .tag-bar .tag-select span i {
   margin: 0 0.3125rem;
-  color: var(--kb-on-surface-secondary);
-  font-size: 1rem;
+  color: var(--color-on-surface-secondary);
+  font-size: var(--font-size-16);
 }
 
 .tag-bar .tag-select span i.fa-caret-down {
-  color: var(--kb-on-surface-quaternary);
-  font-size: 0.75rem;
+  color: var(--color-on-surface-quaternary);
+  font-size: var(--font-size-12);
 }
 
 .tag-bar .tag-select span i.fa-tag {
@@ -45,13 +45,13 @@
 
 .tag-bar .tag-select span i.fa-money,
 .tag-bar .tag-select span i.fa-credit-card {
-  font-size: 1rem;
+  font-size: var(--font-size-16);
 }
 
 .tag-bar .tag-select:hover .tag-select-box {
   max-height: 31.25rem;
   padding: 1.25rem 1.5625rem;
-  border: 0.0625rem solid var(--kb-outline-secondary);
+  border: 0.0625rem solid var(--color-outline-secondary);
   box-shadow: 0.0625rem 0.1875rem 0.125rem rgba(0, 0, 0, 0.11);
 }
 
@@ -61,11 +61,11 @@
   left: 0;
   right: auto;
   max-height: 0;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   z-index: 100;
   padding: 0 0.9375rem;
-  font-size: 0.75rem;
-  color: var(--kb-on-surface-quaternary);
+  font-size: var(--font-size-12);
+  color: var(--color-on-surface-quaternary);
   overflow: hidden;
   width: 17rem;
   max-width: min(17rem, 95vw);
@@ -81,7 +81,7 @@
 
 .tag-bar .tag-select .tag-select-box strong {
   display: block;
-  font-weight: 400;
+  font-weight: var(--font-weight-regular);
   margin: 0 0 0.625rem;
 }
 
@@ -94,18 +94,18 @@
   display: inline-block;
   width: 9%;
   margin: 0 1% 0 0;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   vertical-align: middle;
 }
 
 .tag-bar .tag-select .tag-select-box label {
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
   display: inline-block;
   width: 85%;
-  line-height: 1.25rem;
+  line-height: var(--line-height-20);
   vertical-align: middle;
   margin: 0;
-  font-weight: 400;
+  font-weight: var(--font-weight-regular);
   overflow-wrap: anywhere;
 }
 
@@ -118,8 +118,8 @@
 
 .tag-bar .tag-select .tag-select-box a {
   display: block;
-  font-size: 0.75rem;
-  line-height: 1.25rem;
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-20);
 }
 
 .tag-bar .tag-selected {
@@ -133,15 +133,15 @@
     width: 64%;
     padding: 0.125rem;
     overflow: hidden;
-    border-left: 0.0625rem solid var(--kb-outline-secondary);
+    border-left: 0.0625rem solid var(--color-outline-secondary);
   }
 }
 
 .tag-bar .tag-selected span {
   display: inline-block;
-  font-size: 0.75rem;
-  color: var(--kb-on-surface-tertiary);
-  background: var(--kb-outline-primary);
+  font-size: var(--font-size-12);
+  color: var(--color-on-surface-tertiary);
+  background: var(--color-outline-primary);
   padding: 0.1875rem 1.25rem;
   margin: 0 0.3125rem;
   transition: all 0.5s;
@@ -149,12 +149,12 @@
 }
 
 .tag-bar .tag-selected span:hover {
-  background-color: var(--kb-primary-50);
+  background-color: var(--color-primary-50);
 }
 
 @media (max-width: 48rem) {
   .tag-bar .tag-selected span {
-    font-size: 0.625rem;
+    font-size: var(--font-size-10);
     padding: 0.1875rem 0.3125rem;
     display: block;
     margin: 0 0 0.125rem;
@@ -193,11 +193,11 @@
 
 .inline-row-tag-bar .tag-bar .tag-select span i {
   margin: 0 0.1875rem;
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
 }
 
 .inline-row-tag-bar .tag-bar .tag-select span i.fa-tag {
-  font-size: 0.75rem;
+  font-size: var(--font-size-12);
 }
 
 .inline-row-tag-bar .tag-bar .tag-select-box label {
@@ -213,33 +213,33 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .kaui-tags-index .tags-details-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
 .kaui-tags-index #tags-table tbody tr td span {
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-primary-25);
-  border: 0.0625rem solid var(--kb-primary-50);
-  color: var(--kb-primary);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-primary-25);
+  border: 0.0625rem solid var(--color-primary-50);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }
 
 .kaui-tags-index table.tags-table td:nth-of-type(2) a {
-  font-weight: 600;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   text-decoration: none;
   
 }
@@ -251,21 +251,21 @@
 
 .kaui-tags-index table th {
   padding: 0.375rem .75rem !important;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .kaui-tags-index table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .kaui-tags-index #tags-table_filter {
@@ -278,33 +278,33 @@
   width: 20rem;
   height: 2.2rem;
   padding: 0.3rem 1rem;
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.375rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   outline: none;
 }
 
 .kaui-tags-index #tags-table_filter input:focus {
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .kaui-tags-index .pagination a:not(:first-child):not(:last-child) {
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   display: flex;
   align-items: center;
   padding: 0.5rem 1rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
 .kaui-tags-index .pagination a:not(:first-child):not(:last-child).btn-primary {
-  color: var(--kb-on-surface-secondary);
-  background-color: var(--kb-surface-container) !important;
+  color: var(--color-on-surface-secondary);
+  background-color: var(--color-surface-container) !important;
   border: 0 !important;
 }
 
@@ -316,9 +316,9 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-family: var(--font-product);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
 }
 
 .kaui-tags-index .dataTables_paginate span .paginate_button {
@@ -327,28 +327,28 @@
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: var(--kb-on-surface-quaternary) !important; 
+  color: var(--color-on-surface-quaternary) !important; 
   text-decoration: none;
   border: 0 !important;
 }
 
 .kaui-tags-index .dataTables_paginate .paginate_button:hover {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
 }
 
 .kaui-tags-index .dataTables_paginate .paginate_button.current {
-  background-color: var(--kb-surface-container) !important;
+  background-color: var(--color-surface-container) !important;
   border-radius: 0.375rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-tags-index .dataTables_paginate .paginate_button.last,
 .kaui-tags-index .dataTables_paginate .paginate_button.previous {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 0.5rem 0.875rem;
-  color: var(--kb-neutral-600);
+  color: var(--color-neutral-600);
 }
 
 /* app/views/kaui/account_tags/index.html.erb */
@@ -362,31 +362,31 @@
   align-items: start;
   justify-content: space-between;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--kb-outline-primary);
+  border-bottom: 0.0625rem solid var(--color-outline-primary);
 }
 
 .kaui-account-tags-index .account-tags .account-tags-header h2 {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   font-size: 1.125rem;
   line-height: 1.75rem;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
   margin-bottom: 1.25rem;
 }
 
 .kaui-account-tags-index .account-tags .bundle-details-header b {
-  font-weight: 600;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-secondary);
+  color: var(--color-on-surface-secondary);
 }
 
 .kaui-account-tags-index .account-tags .bundle-details-header p {
-  font-weight: 400;
-  font-size: 0.75rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
 }
 
 .kaui-account-tags-index .account-tags .account-tags-table {
@@ -397,58 +397,58 @@
 
 .kaui-account-tags-index .account-tags .account-tags-table th {
   padding: 0.375rem 1.625rem 0.375rem 0.75rem;
-  font-weight: 500;
-  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
   line-height: 1.125rem;
   letter-spacing: 0;
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   text-transform: capitalize;
 }
 
 .kaui-account-tags-index .account-tags .account-tags-table tr td:not(:first-child) a {
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
   text-decoration: none !important;
 }
 
 .kaui-account-tags-index .account-tags .account-tags-table .category-bedge {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-surface-container) !important;
+  border: 0.0625rem solid var(--color-surface-container) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-secondary) !important;
-  background-color: var(--kb-surface-container-low);
+  color: var(--color-on-surface-secondary) !important;
+  background-color: var(--color-surface-container-low);
   text-transform: capitalize;
 }
 
 .kaui-account-tags-index .account-tags .account-tags-table .phase-type {
   display: inline-block;
   padding: 0.125rem 0.5rem !important;
-  border: 0.0625rem solid var(--kb-primary-50) !important;
+  border: 0.0625rem solid var(--color-primary-50) !important;
   border-radius: 624.9375rem;
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-primary) !important;
-  background-color: var(--kb-primary-25);
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-25);
   text-transform: capitalize;
 }
 
 .kaui-account-tags-index .account-tags .account-tags-table td {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
   padding: 1rem 0.5rem !important;
   line-height: 1.125rem !important;
   text-align: start;
-  color: var(--kb-on-surface-tertiary) !important;
+  color: var(--color-on-surface-tertiary) !important;
 }
 
 .kaui-account-tags-index .account-tags .search table th:first-of-type, .search table td:first-of-type {
-  font-weight: 500 !important;
+  font-weight: var(--font-weight-medium) !important;
 }
 
 .kaui-account-tags-index .account-tags .cancel-menu ul {
@@ -462,15 +462,15 @@
 }
 
 .kaui-account-tags-index .account-tags .cancel-menu li:hover {
-  background-color: var(--kb-surface-container-low) !important;
+  background-color: var(--color-surface-container-low) !important;
 }
 
 .kaui-account-tags-index .account-tags .cancel-menu li a {
-  font-weight: 500 !important;
-  font-size: 0.875rem !important;
-  line-height: 1.25rem !important;
+  font-weight: var(--font-weight-medium) !important;
+  font-size: var(--font-size-14) !important;
+  line-height: var(--line-height-20) !important;
   letter-spacing: 0 !important;
-  color: var(--kb-on-surface-quaternary) !important;
+  color: var(--color-on-surface-quaternary) !important;
   text-transform: capitalize !important;
   text-decoration: none;
 }
@@ -479,13 +479,13 @@
   background-color: transparent !important;
   border: none !important;
   padding: 0 !important;
-  color: var(--kb-error) !important;
+  color: var(--color-error) !important;
   flex-direction: row-reverse;
   text-transform: capitalize;
   gap: 0.0625rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
   margin-left: 0.75rem;
   text-decoration: none;
@@ -503,29 +503,29 @@
 }
 
 .kaui-account-tags-index .account-tags .change-btn {
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
-  color: var(--kb-on-surface-tertiary);
+  color: var(--color-on-surface-tertiary);
   margin-left: 0.75rem;
   text-decoration: none;
 }
 
 .kaui-account-tags-index .account-tags .pagination a:not(:first-child):not(:last-child) {
-  color: var(--kb-on-surface-quaternary);
+  color: var(--color-on-surface-quaternary);
   display: flex;
   align-items: center;
   padding: 0.5rem 1rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
   letter-spacing: 0;
 }
 
 .kaui-account-tags-index .account-tags .pagination a:not(:first-child):not(:last-child).btn-primary {
-  color: var(--kb-on-surface-secondary);
-  background-color: var(--kb-surface-container) !important;
+  color: var(--color-on-surface-secondary);
+  background-color: var(--color-surface-container) !important;
   border: 0 !important;
 }
 
@@ -533,9 +533,9 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-family: var(--font-product);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
 }
 
 .kaui-account-tags-index .account-tags .dataTables_paginate span .paginate_button {
@@ -544,28 +544,28 @@
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: var(--kb-on-surface-quaternary) !important; 
+  color: var(--color-on-surface-quaternary) !important; 
   text-decoration: none;
   border: 0 !important;
 }
 
 .kaui-account-tags-index .account-tags .dataTables_paginate .paginate_button:hover {
-  background-color: var(--kb-surface-container);
+  background-color: var(--color-surface-container);
 }
 
 .kaui-account-tags-index .account-tags .dataTables_paginate .paginate_button.current {
-  background-color: var(--kb-surface-container) !important;
+  background-color: var(--color-surface-container) !important;
   border-radius: 0.375rem !important;
-  color: var(--kb-on-surface-secondary) !important;
+  color: var(--color-on-surface-secondary) !important;
 }
 
 .kaui-account-tags-index .account-tags .dataTables_paginate .paginate_button.last,
 .kaui-account-tags-index .account-tags .dataTables_paginate .paginate_button.previous {
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.5rem;
-  background-color: var(--kb-neutral-0);
+  background-color: var(--color-neutral-0);
   padding: 0.5rem 0.875rem;
-  color: var(--kb-neutral-600);
+  color: var(--color-neutral-600);
 }
 
 .kaui-account-tags-index .account-tags #tags-table_filter {
@@ -578,17 +578,17 @@
   width: 20rem;
   height: 2.2rem;
   padding: 0.3rem 1rem;
-  border: 0.0625rem solid var(--kb-outline-primary);
+  border: 0.0625rem solid var(--color-outline-primary);
   border-radius: 0.375rem;
-  font-weight: 500;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  color: var(--kb-on-surface-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-20);
+  color: var(--color-on-surface-secondary);
   outline: none;
 }
 
 .kaui-account-tags-index .account-tags #tags-table_filter input:focus {
-  border-color: var(--kb-primary);
+  border-color: var(--color-primary);
 }
 
 .kaui-account-tags-index .account-tags #tags-table_wrapper .row:nth-of-type(2) {
@@ -602,10 +602,10 @@
 .kaui-account-tags-index .account-tags #tags-table tbody tr td span {
   padding: 0.125rem 0.5rem;
   border-radius: 62.4375rem;
-  background-color: var(--kb-primary-25);
-  border: 0.0625rem solid var(--kb-primary-50);
-  color: var(--kb-primary);
-  font-weight: 500;
-  font-size: 0.75rem;
+  background-color: var(--color-primary-25);
+  border: 0.0625rem solid var(--color-primary-50);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-12);
   line-height: 1.125rem;
 }

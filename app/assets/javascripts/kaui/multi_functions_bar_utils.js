@@ -327,7 +327,7 @@ function populateSavedSearchesDropdown() {
     
     var nameSpan = $('<span>', {
       class: 'text-black-700 fs-6 text-normal',
-      style: 'font-weight: 500; font-size: 0.875rem !important; line-height: 1.25rem;',
+      style: 'font-weight: var(--font-weight-medium); font-size: var(--font-size-14) !important; line-height: var(--line-height-20);',
       text: name
     });
     

@@ -321,8 +321,8 @@ $(document).ready(function() {
 function showError(field, message) {
     clearError(field);
     field.addClass('error-field');
-    field.css('border-color', '#dc3545');
-    var errorDiv = $('<div class="error-message" style="color: #dc3545; font-size: 0.875rem; margin-top: 0.25rem;"></div>').text(message);
+    field.css('border-color', 'var(--color-error)');
+    var errorDiv = $('<div class="error-message" style="color: var(--color-error); font-size: var(--font-size-14); margin-top: 0.25rem;"></div>').text(message);
     field.parent().append(errorDiv);
 }
 
