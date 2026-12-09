@@ -66,6 +66,7 @@ module Kaui
       # Flag the session as signed in through the exchange: killbill-aviate (Aviate::SSO_SESSION_KEY) then displays the
       # Aviate sidebar on the Kaui pages. Set after reset_session, so it only lives as long as this session.
       session[SSO_SESSION_KEY] = true
+      store_aviate_plugin_token(token, claims)
 
       user
     end
@@ -81,6 +82,17 @@ module Kaui
       user.kb_session_id = kb_session_id
       user.save!
       user
+    end
+
+    # When killbill-aviate is installed, its pages call the Aviate plugin with the token of a cookie, which its own sign-in
+    # form sets. Store the token verified here in that cookie, so that the users coming from Aviate don't have to sign in
+    # to Aviate again in Kaui (killbill/killbill-aviate-ui#36). Only an ID token: the plugin reads the plan claims, which
+    # are only on the ID token. Skipped without killbill-aviate, or with a version that predates Aviate.store_plugin_jwt.
+    def store_aviate_plugin_token(token, claims)
+      return unless claims['token_use'] == 'id'
+      return unless defined?(::Aviate) && ::Aviate.respond_to?(:store_plugin_jwt)
+
+      ::Aviate.store_plugin_jwt(cookies, token, secure: request.ssl?)
     end
 
     def login_to_kb_with_password!(claims)
