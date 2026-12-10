@@ -44,10 +44,15 @@ module Kaui
       end
 
       formatter = lambda do |role_definition|
+        permissions = Array(role_definition.permissions).join(', ')
+
+        # Kill Bill can return a role without a name: there is no edit route for it, and building one would fail the whole page
+        next [ERB::Util.html_escape(role_definition.role.to_s), permissions, ''] if role_definition.role.blank?
+
         edit_path = view_context.edit_role_definition_path(role_definition.role)
         [
           view_context.link_to(role_definition.role, edit_path),
-          Array(role_definition.permissions).join(', '),
+          permissions,
           view_context.link_to('Edit', edit_path, class: 'kaui-button edit-button custom-hover text-decoration-none')
         ]
       end
@@ -88,6 +93,15 @@ module Kaui
       # Sanity is done on the server side
       @role_definition = Kaui::RoleDefinition.new(params.require(:role_definition))
       @role_definition.permissions = @role_definition.permissions.split(',')
+
+      # Kill Bill does not reject a blank role name: it would store a role that can never be edited
+      if @role_definition.role.blank?
+        @role_definition.permissions = @role_definition.permissions.join(',')
+        flash.now[:error] = 'Role name cannot be blank'
+        render action: :new
+        return
+      end
+      @role_definition.role = @role_definition.role.strip
 
       begin
         @role_definition = @role_definition.create(current_user.kb_username, params[:reason], params[:comment], options_for_klient)
