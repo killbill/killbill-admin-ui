@@ -35,6 +35,18 @@ module Kaui
       assert_equal "Role '#{role_definition['role']}' was successfully created", flash[:notice]
     end
 
+    test 'should not send a blank role name to Kill Bill' do
+      create_called = false
+      Kaui::RoleDefinition.stub(:post, ->(*) { create_called = true }) do
+        post :create, params: { role_definition: { role: '   ', permissions: 'account:view' } }
+      end
+
+      assert_not create_called
+      assert_equal 'Role name cannot be blank', flash[:error]
+      assert_response :success
+      assert_equal 'account:view', assigns(:role_definition).permissions
+    end
+
     test 'should return an error if there is a error while creating role' do
       role_definition = {}
 
@@ -106,6 +118,27 @@ module Kaui
       assert_includes row[0], "href=\"#{edit_role_definition_path('finance')}\""
       assert_equal 'invoice:view', row[1]
       assert_includes row[2], "href=\"#{edit_role_definition_path('finance')}\""
+    end
+
+    test 'should list roles without a name without linking to their edit page' do
+      roles = [Kaui::RoleDefinition.new(role: '', permissions: ['invoice:view']),
+               Kaui::RoleDefinition.new(role: nil, permissions: ['account:view']),
+               Kaui::RoleDefinition.new(role: 'finance', permissions: ['invoice:view'])]
+
+      Kaui::RoleDefinition.stub(:find_all, roles) do
+        get :pagination, params: { draw: 1, start: 0, length: 10 }, format: :json
+      end
+
+      assert_response :success
+      data = JSON.parse(response.body)['data']
+      assert_equal 3, data.size
+      unnamed = data.reject { |row| row[0].include?('finance') }
+      assert_equal 2, unnamed.size
+      unnamed.each do |row|
+        assert_not_includes row[0], 'href'
+        assert_equal '', row[2]
+      end
+      assert_equal(%w[account:view invoice:view], unnamed.pluck(1).sort)
     end
 
     test 'should handle servers that cannot list role definitions' do
