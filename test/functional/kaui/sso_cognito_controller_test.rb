@@ -229,6 +229,62 @@ module Kaui
       assert_nil session[:aviate_sso]
     end
 
+    #
+    # Aviate plugin token (killbill-aviate)
+    #
+
+    test 'stores the token for the Aviate pages when killbill-aviate is installed' do
+      jwt = token
+      with_aviate do |stored|
+        exchange(jwt, kb_username: 'bob', kb_password: 'secret')
+
+        assert_response :ok
+        assert_equal [[jwt, false]], stored
+        assert_equal jwt, cookies[:jwt_token]
+      end
+    end
+
+    test 'stores the token for the Aviate pages in bearer mode too' do
+      @principal = 'cognito:alice@acme.com'
+      jwt = token
+      with_aviate do |stored|
+        exchange(jwt)
+
+        assert_response :ok
+        assert_equal [[jwt, false]], stored
+      end
+    end
+
+    # The Aviate plugin reads the plan claims, which are only on the ID token
+    test 'does not store an access token for the Aviate pages' do
+      with_aviate do |stored|
+        exchange(token(token_use: 'access'), kb_username: 'bob', kb_password: 'secret')
+
+        assert_response :ok
+        assert_empty stored
+        assert_nil cookies[:jwt_token]
+      end
+    end
+
+    test 'does not store the token without killbill-aviate' do
+      skip 'killbill-aviate is loaded' if defined?(::Aviate)
+
+      exchange(token, kb_username: 'bob', kb_password: 'secret')
+
+      assert_response :ok
+      assert_nil cookies[:jwt_token]
+    end
+
+    test 'does not store the token when the Kill Bill login fails' do
+      @kb_error = KillBillClient::API::Unauthorized
+      with_aviate do |stored|
+        exchange(token, kb_username: 'bob', kb_password: 'wrong')
+
+        assert_response :unauthorized
+        assert_empty stored
+      end
+    end
+
     test 'keeps the CSRF protection for the requests without a bearer token' do
       Kaui::SsoCognitoController.allow_forgery_protection = true
 
@@ -311,6 +367,23 @@ module Kaui
 
     def json
       JSON.parse(response.body)
+    end
+
+    # Stands for killbill-aviate (not a Kaui dependency): Aviate.store_plugin_jwt sets the jwt_token cookie.
+    # Yields the [token, secure] pairs it was called with.
+    def with_aviate
+      skip 'killbill-aviate is loaded' if defined?(::Aviate)
+
+      stored = []
+      aviate = Module.new
+      aviate.define_singleton_method(:store_plugin_jwt) do |cookies, token, secure:|
+        stored << [token, secure]
+        cookies[:jwt_token] = { value: token, httponly: true, secure:, same_site: :strict }
+      end
+      Object.const_set(:Aviate, aviate)
+      yield stored
+    ensure
+      Object.send(:remove_const, :Aviate) if aviate && Object.const_defined?(:Aviate) && ::Aviate.equal?(aviate)
     end
 
     def assert_not_kb_login
