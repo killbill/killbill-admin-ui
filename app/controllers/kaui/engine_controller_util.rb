@@ -151,7 +151,7 @@ module Kaui
         as_string(exception.cause)
       else
         log_rescue_error(exception)
-        exception.message.to_s[0..200]
+        to_utf8(exception.message)[0..200]
       end
     end
 
@@ -160,6 +160,9 @@ module Kaui
     end
 
     def as_string_from_response(response)
+      # Net::HTTP returns the body as ASCII-8BIT: a non-JSON body (e.g. an HTML error page) would otherwise end up
+      # as binary in the flash and break the session cookie serialization (JSON::GeneratorError)
+      response = to_utf8(response)
       error_message = response
       begin
         # BillingExceptionJson?
@@ -174,7 +177,12 @@ module Kaui
         error_message += " (code=#{error_message['code']})" if error_message['code'].present?
       end
       # Limit the error size to avoid ActionDispatch::Cookies::CookieOverflow
-      error_message.to_s[0..200]
+      to_utf8(error_message)[0..200]
+    end
+
+    # Return a valid UTF-8 copy of the given string (invalid bytes are replaced)
+    def to_utf8(str)
+      str.to_s.dup.force_encoding(Encoding::UTF_8).scrub
     end
 
     def nested_hash_value(obj, key)
