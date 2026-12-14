@@ -21,7 +21,6 @@ require 'concurrent'
 require 'mustache-js-rails'
 require 'nokogiri'
 require 'time'
-require 'spinjs-rails'
 require 'popper_js'
 require 'killbill_assets_ui'
 
