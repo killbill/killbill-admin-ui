@@ -105,6 +105,34 @@ module Kaui
       assert_equal plugin_properties[:password], response_plugin_properties[7]
     end
 
+    # Net::HTTP returns the invoice template as ASCII-8BIT (https://github.com/killbill/killbill-admin-ui/issues/662)
+    test 'should return the invoice template as UTF-8' do
+      template = '<html><body>Facture – 10,00 €</body></html>'
+      KillBillClient::Model::Invoice.stub(:get_invoice_template, template.b) do
+        result = Kaui::AdminTenant.get_invoice_template(false, {})
+
+        assert_equal Encoding::UTF_8, result.encoding
+        assert_equal template, result
+        # As the admin tenant page renders it
+        assert_nothing_raised { ActiveSupport::SafeBuffer.new('é ') << ERB::Util.html_escape(result) }
+      end
+    end
+
+    test 'should replace invalid UTF-8 bytes in the invoice template' do
+      KillBillClient::Model::Invoice.stub(:get_invoice_template, "<p>Caf\xE9</p>".b) do
+        result = Kaui::AdminTenant.get_invoice_template(false, {})
+
+        assert result.valid_encoding?
+        assert_equal "<p>Caf\uFFFD</p>", result
+      end
+    end
+
+    test 'should return nil when there is no invoice template' do
+      KillBillClient::Model::Invoice.stub(:get_invoice_template, nil) do
+        assert_nil Kaui::AdminTenant.get_invoice_template(false, {})
+      end
+    end
+
     private
 
     def plugins_repo
