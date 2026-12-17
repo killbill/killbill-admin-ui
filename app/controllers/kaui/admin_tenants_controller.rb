@@ -56,6 +56,12 @@ module Kaui
         @invoice_template = nil
       end
 
+      fetch_manual_pay_invoice_template = promise do
+        Kaui::AdminTenant.get_invoice_template(true, options)
+      rescue StandardError
+        @manual_pay_invoice_template = nil
+      end
+
       fetch_invoice_translations = promise do
         Kaui::AdminTenant.get_invoice_translations(options)
       rescue StandardError
@@ -83,6 +89,11 @@ module Kaui
       @overdue_config_exists = @overdue_xml.present? || (@overdue&.overdue_states.present? && !@overdue.has_states)
       @invoice_template = begin
         wait(fetch_invoice_template)
+      rescue StandardError
+        nil
+      end
+      @manual_pay_invoice_template = begin
+        wait(fetch_manual_pay_invoice_template)
       rescue StandardError
         nil
       end
@@ -403,7 +414,8 @@ module Kaui
       options[:api_key] = current_tenant.api_key
       options[:api_secret] = current_tenant.api_secret
 
-      template = Kaui::AdminTenant.get_invoice_template(false, options)
+      is_manual_pay = params[:manual_pay].to_s == 'true'
+      template = Kaui::AdminTenant.get_invoice_template(is_manual_pay, options)
 
       if template.present?
         render body: template, content_type: 'text/html'

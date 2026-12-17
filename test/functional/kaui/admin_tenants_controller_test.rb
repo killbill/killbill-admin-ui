@@ -110,6 +110,22 @@ module Kaui
       assert response.body.present?
     end
 
+    test 'should fetch and display the uploaded manual pay invoice template' do
+      tenant = create_kaui_tenant
+      post :upload_invoice_template, params: { id: tenant.id, manual_pay: '1', invoice_template: fixture_file_upload("#{FIXTURES_PATH}/invoice_template-v1.html") }
+      assert_redirected_to admin_tenant_path(tenant.id, active_tab: 'InvoiceTemplate')
+
+      get :invoice_template, params: { id: tenant.id, manual_pay: true }
+      assert_response :success
+      assert_equal 'text/html', response.content_type.split(';').first
+      assert response.body.present?
+
+      get :show, params: { id: tenant.id }
+      assert_response :success
+      assert assigns(:manual_pay_invoice_template).present?
+      assert_select 'iframe[src=?]', admin_tenant_invoice_template_path(tenant.id, manual_pay: true)
+    end
+
     test 'should upload invoice translation' do
       tenant = create_kaui_tenant
       post :upload_invoice_translation, params: { id: tenant.id, invoice_translation: fixture_file_upload("#{FIXTURES_PATH}/invoice_translation_fr-v1.properties"), translation_locale: 'fr_FR' }

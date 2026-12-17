@@ -1,10 +1,12 @@
 <% if can? :config_upload, Kaui::AdminTenant %>
     <div class="tab-pane fade invoice-template form-invoice-template" id="InvoiceTemplate">
-      <% if @invoice_template.present? %>
+      <% [[@invoice_template, 'Automatic Pay', false], [@manual_pay_invoice_template, 'Manual Pay', true]].each do |template, template_label, is_manual_pay| %>
+        <% next unless template.present? %>
         <div class="invoice-template-display mb-4">
+          <h6 class="mb-2"><%= template_label %></h6>
           <div class="card">
             <div class="card-body p-0">
-              <iframe src="<%= admin_tenant_invoice_template_path(@tenant.id) %>" style="width: 100%; height: 500px; border: none;" title="Invoice Template Preview"></iframe>
+              <iframe src="<%= admin_tenant_invoice_template_path(@tenant.id, is_manual_pay ? { manual_pay: true } : {}) %>" style="width: 100%; height: 500px; border: none;" title="<%= template_label %> Invoice Template Preview"></iframe>
             </div>
           </div>
           <div class="mt-2">
@@ -17,7 +19,7 @@
                 onclick: '$(this).toggleClass("active"); $(this).next("pre").toggle(); return false;'
               }
             } %>
-            <pre class="mb-0 mt-2 p-2 bg-light" style="display: none; max-height: 400px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; font-family: monospace; font-size: var(--font-size-12);"><%= html_escape(@invoice_template) %></pre>
+            <pre class="mb-0 mt-2 p-2 bg-light" style="display: none; max-height: 400px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; font-family: monospace; font-size: var(--font-size-12);"><%= html_escape(template) %></pre>
           </div>
         </div>
       <% end %>
