@@ -3,7 +3,7 @@ version: '3.8'
 services:
   killbill:
     network_mode: host
-    image: killbill/killbill:0.24.0
+    image: docker.cloudsmith.io/killbill/docker/killbill:0.25.8
     environment:
       - KILLBILL_CATALOG_URI=SpyCarAdvanced.xml
       - KILLBILL_DAO_URL=jdbc:mysql://127.0.0.1:3306/killbill
@@ -12,6 +12,9 @@ services:
       - KILLBILL_SERVER_TEST_MODE=true
       - KILLBILL_INVOICE_SANITY_SAFETY_BOUND_ENABLED=false
       - KILLBILL_INVOICE_MAX_DAILY_NUMBER_OF_ITEMS_SAFETY_BOUND=-1
+      # The 0.25 image polls its queues (POLLING), which makes callCompletion=true requests time out (HTTP 408)
+      - KB_org_killbill_notificationq_main_queue_mode=STICKY_EVENTS
+      - KB_org_killbill_persistent_bus_main_queue_mode=STICKY_EVENTS
     depends_on:
       - db
   db:
