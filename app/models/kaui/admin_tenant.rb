@@ -16,7 +16,10 @@ module Kaui
       end
 
       def get_invoice_template(is_manual_pay, options = {})
-        KillBillClient::Model::Invoice.get_invoice_template(is_manual_pay, nil, options)
+        template = KillBillClient::Model::Invoice.get_invoice_template(is_manual_pay, nil, options)
+        # Net::HTTP returns the template as ASCII-8BIT: with any non-ASCII character, rendering it in a view raised
+        # Encoding::CompatibilityError (incompatible encodings: UTF-8 and ASCII-8BIT). Kill Bill sends it as UTF-8.
+        template.is_a?(String) ? template.dup.force_encoding(Encoding::UTF_8).scrub : template
       end
 
       def upload_invoice_translation(invoice_translation, locale, delete_if_exists, user = nil, reason = nil, comment = nil, options = {})
