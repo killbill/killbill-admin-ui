@@ -53,9 +53,9 @@ jobs:
       - name: Log in to Cloudsmith
         # Kill Bill 0.25.x images are only published to the private Cloudsmith repository killbill/docker
         env:
-          CLOUDSMITH_TOKEN: ${{ secrets.CLOUDSMITH_KAUI_MAVEN_REPO_PASSWORD }}
+          CLOUDSMITH_TOKEN: ${{ secrets.CLOUDSMITH_DOCKER_TOKEN }}
         run: |
-          : "${CLOUDSMITH_TOKEN:?the CLOUDSMITH_KAUI_MAVEN_REPO_PASSWORD secret is not available to this workflow}"
+          : "${CLOUDSMITH_TOKEN:?the CLOUDSMITH_DOCKER_TOKEN secret is not available to this workflow}"
           echo "$CLOUDSMITH_TOKEN" | docker login docker.cloudsmith.io -u killbill/docker --password-stdin
       - name: Start stack
         run: |
