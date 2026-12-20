@@ -4,14 +4,16 @@
         <%= render partial: 'invoice_template_preview',
                    locals: { title: 'Automatic Pay Template',
                              template: @invoice_template,
-                             src: admin_tenant_invoice_template_path(@tenant.id) } %>
+                             src: admin_tenant_invoice_template_path(@tenant.id),
+                             delete_path: admin_tenant_delete_invoice_template_path(@tenant.id) } %>
       <% end %>
 
       <% if @manual_pay_invoice_template.present? %>
         <%= render partial: 'invoice_template_preview',
                    locals: { title: 'Manual Pay Template',
                              template: @manual_pay_invoice_template,
-                             src: admin_tenant_invoice_template_path(@tenant.id, manual_pay: true) } %>
+                             src: admin_tenant_invoice_template_path(@tenant.id, manual_pay: true),
+                             delete_path: admin_tenant_delete_invoice_template_path(@tenant.id, manual_pay: true) } %>
       <% end %>
 
       <%= form_tag({:action => :upload_invoice_template}, :method => 'post', :multipart => true, :class => 'form-horizontal') do %>

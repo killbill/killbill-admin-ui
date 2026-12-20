@@ -31,6 +31,14 @@
                           onclick: '$(this).blur(); var $row = $(this).closest("tr").next(".invoice-translation-source-row"); $row.toggle(); $(this).find(".kaui-button-label").text($row.is(":visible") ? "Hide Source" : "View Source"); return false;'
                         }
                       } %>
+                      <%= link_to admin_tenant_delete_invoice_translation_path(@tenant.id, translation_locale: locale), method: :delete, data: { confirm: t('admin_tenants.delete_invoice_translation_confirmation', translation_locale: locale) }, class: "text-decoration-none" do %>
+                        <%= render "kaui/components/button/button", {
+                          label: 'Delete',
+                          variant: "outline-secondary d-inline-flex align-items-center gap-1",
+                          type: "button",
+                          html_class: "kaui-button custom-hover"
+                        } %>
+                      <% end %>
                     </td>
                   </tr>
                   <tr class="invoice-translation-source-row" style="display: none;">
