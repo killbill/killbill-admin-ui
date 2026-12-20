@@ -147,6 +147,77 @@ module Kaui
       assert_equal I18n.t('errors.messages.locale_required'), flash[:error]
     end
 
+    test 'should delete the automatic pay invoice template only' do
+      tenant = create_kaui_tenant
+      upload_both_invoice_templates(tenant)
+
+      delete :delete_invoice_template, params: { id: tenant.id }
+
+      assert_redirected_to admin_tenant_path(tenant.id, active_tab: 'InvoiceTemplate')
+      assert_equal I18n.t('flashes.notices.invoice_template_deleted_successfully'), flash[:notice]
+
+      get :show, params: { id: tenant.id }
+      assert_select "iframe[src='#{admin_tenant_invoice_template_path(tenant.id)}']", count: 0
+      assert_select "iframe[src='#{admin_tenant_invoice_template_path(tenant.id, manual_pay: true)}']"
+    end
+
+    test 'should delete the manual pay invoice template only' do
+      tenant = create_kaui_tenant
+      upload_both_invoice_templates(tenant)
+
+      delete :delete_invoice_template, params: { id: tenant.id, manual_pay: 'true' }
+
+      assert_redirected_to admin_tenant_path(tenant.id, active_tab: 'InvoiceTemplate')
+      assert_equal I18n.t('flashes.notices.invoice_template_deleted_successfully'), flash[:notice]
+
+      get :show, params: { id: tenant.id }
+      assert_select "iframe[src='#{admin_tenant_invoice_template_path(tenant.id)}']"
+      assert_select "iframe[src='#{admin_tenant_invoice_template_path(tenant.id, manual_pay: true)}']", count: 0
+    end
+
+    test 'should delete one invoice translation and keep the other locales' do
+      tenant = create_kaui_tenant
+      upload_invoice_translations(tenant, 'fr_FR', 'es_ES')
+
+      delete :delete_invoice_translation, params: { id: tenant.id, translation_locale: 'fr_FR' }
+
+      assert_redirected_to admin_tenant_path(tenant.id, active_tab: 'InvoiceTranslation')
+      assert_equal I18n.t('flashes.notices.invoice_translation_deleted_successfully'), flash[:notice]
+
+      get :show, params: { id: tenant.id }
+      assert_select "a[href='#{admin_tenant_delete_invoice_translation_path(tenant.id, translation_locale: 'fr_FR')}']", count: 0
+      assert_select "a[href='#{admin_tenant_delete_invoice_translation_path(tenant.id, translation_locale: 'es_ES')}']"
+    end
+
+    test 'should not call Kill Bill to delete an invoice translation with an invalid locale' do
+      tenant = create_kaui_tenant
+      never_called = ->(*) { raise Minitest::Assertion, 'Kill Bill must not be called' }
+
+      Kaui::AdminTenant.stub(:delete_tenant_user_key_value, never_called) do
+        [nil, '', '../OVERDUE_CONFIG', 'fr FR', "fr_FR\n", 'fr?x=1'].each do |locale|
+          delete :delete_invoice_translation, params: { id: tenant.id, translation_locale: locale }
+
+          assert_redirected_to admin_tenant_path(tenant.id, active_tab: 'InvoiceTranslation')
+          assert_equal I18n.t('errors.messages.invalid_locale'), flash[:error], "locale: #{locale.inspect}"
+        end
+      end
+    end
+
+    test 'should show an error when Kill Bill fails to delete an invoice template or translation' do
+      tenant = create_kaui_tenant
+      failure = ->(*) { raise StandardError, 'boom' }
+
+      Kaui::AdminTenant.stub(:delete_tenant_user_key_value, failure) do
+        delete :delete_invoice_template, params: { id: tenant.id }
+        assert_redirected_to admin_tenant_path(tenant.id, active_tab: 'InvoiceTemplate')
+        assert_equal 'Failed to delete invoice template: boom', flash[:error]
+
+        delete :delete_invoice_translation, params: { id: tenant.id, translation_locale: 'fr_FR' }
+        assert_redirected_to admin_tenant_path(tenant.id, active_tab: 'InvoiceTranslation')
+        assert_equal 'Failed to delete invoice translation: boom', flash[:error]
+      end
+    end
+
     test 'should upload catalog translation' do
       tenant = create_kaui_tenant
       post :upload_catalog_translation, params: { id: tenant.id, catalog_translation: fixture_file_upload("#{FIXTURES_PATH}/catalog_translation_fr-v1.properties"), translation_locale: 'fr_FR' }
@@ -450,6 +521,27 @@ module Kaui
       assert_redirected_to admin_tenant_path(tenant.id)
       assert_equal 'Tenant was successfully configured', flash[:notice]
       tenant
+    end
+
+    def upload_both_invoice_templates(tenant)
+      template = "#{FIXTURES_PATH}/invoice_template-v1.html"
+      post :upload_invoice_template, params: { id: tenant.id, invoice_template: fixture_file_upload(template) }
+      post :upload_invoice_template, params: { id: tenant.id, manual_pay: '1', invoice_template: fixture_file_upload(template) }
+
+      get :show, params: { id: tenant.id }
+      assert_select "a[href='#{admin_tenant_delete_invoice_template_path(tenant.id)}']"
+      assert_select "a[href='#{admin_tenant_delete_invoice_template_path(tenant.id, manual_pay: true)}']"
+    end
+
+    def upload_invoice_translations(tenant, *locales)
+      locales.each do |locale|
+        post :upload_invoice_translation, params: { id: tenant.id, invoice_translation: fixture_file_upload("#{FIXTURES_PATH}/invoice_translation_fr-v1.properties"), translation_locale: locale }
+      end
+
+      get :show, params: { id: tenant.id }
+      locales.each do |locale|
+        assert_select "a[href='#{admin_tenant_delete_invoice_translation_path(tenant.id, translation_locale: locale)}']"
+      end
     end
 
     def installed_plugins

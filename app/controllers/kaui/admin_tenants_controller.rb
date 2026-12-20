@@ -462,6 +462,32 @@ module Kaui
       redirect_to admin_tenant_path(current_tenant.id, active_tab: 'InvoiceTranslation'), notice: I18n.t('flashes.notices.invoice_translation_uploaded_successfully')
     end
 
+    def delete_invoice_template
+      current_tenant = safely_find_tenant_by_id(params[:id])
+      key = params[:manual_pay] == 'true' ? 'INVOICE_MP_TEMPLATE' : 'INVOICE_TEMPLATE'
+
+      delete_invoice_key(current_tenant, key,
+                         active_tab: 'InvoiceTemplate',
+                         success_message: I18n.t('flashes.notices.invoice_template_deleted_successfully'),
+                         failure_message: 'Failed to delete invoice template')
+    end
+
+    def delete_invoice_translation
+      current_tenant = safely_find_tenant_by_id(params[:id])
+      locale = params[:translation_locale].to_s
+
+      # The locale ends up in the Kill Bill URL: never send anything but a plain locale name
+      unless locale.match?(/\A[A-Za-z0-9_-]+\z/)
+        flash[:error] = I18n.t('errors.messages.invalid_locale')
+        redirect_to admin_tenant_path(current_tenant.id, active_tab: 'InvoiceTranslation') and return
+      end
+
+      delete_invoice_key(current_tenant, "INVOICE_TRANSLATION_#{locale}",
+                         active_tab: 'InvoiceTranslation',
+                         success_message: I18n.t('flashes.notices.invoice_translation_deleted_successfully'),
+                         failure_message: 'Failed to delete invoice translation')
+    end
+
     def upload_catalog_translation
       current_tenant = safely_find_tenant_by_id(params[:id])
 
@@ -633,6 +659,21 @@ module Kaui
     end
 
     private
+
+    def delete_invoice_key(tenant, key, active_tab:, success_message:, failure_message:)
+      options = tenant_options_for_client
+      options[:api_key] = tenant.api_key
+      options[:api_secret] = tenant.api_secret
+
+      begin
+        Kaui::AdminTenant.delete_tenant_user_key_value(key, options[:username], nil, comment, options)
+        flash[:notice] = success_message
+      rescue StandardError => e
+        flash[:error] = "#{failure_message}: #{as_string(e)}"
+      end
+
+      redirect_to admin_tenant_path(tenant.id, active_tab:)
+    end
 
     # Share code to handle render on error
     def fetch_state_for_new_catalog_screen(options)
