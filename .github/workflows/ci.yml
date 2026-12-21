@@ -52,11 +52,14 @@ jobs:
           bundler-cache: true
       - name: Log in to Cloudsmith
         # Kill Bill 0.25.x images are only published to the private Cloudsmith repository killbill/docker
+        # Org-level secrets (technical-support#387)
         env:
-          CLOUDSMITH_TOKEN: ${{ secrets.CLOUDSMITH_DOCKER_TOKEN }}
+          CLOUDSMITH_USERNAME: ${{ secrets.CLOUDSMITH_KILLBILL_DOCKER_USERNAME }}
+          CLOUDSMITH_PASSWORD: ${{ secrets.CLOUDSMITH_KILLBILL_DOCKER_PASSWORD }}
         run: |
-          : "${CLOUDSMITH_TOKEN:?the CLOUDSMITH_DOCKER_TOKEN secret is not available to this workflow}"
-          echo "$CLOUDSMITH_TOKEN" | docker login docker.cloudsmith.io -u killbill/docker --password-stdin
+          : "${CLOUDSMITH_USERNAME:?the CLOUDSMITH_KILLBILL_DOCKER_USERNAME secret is not available to this workflow}"
+          : "${CLOUDSMITH_PASSWORD:?the CLOUDSMITH_KILLBILL_DOCKER_PASSWORD secret is not available to this workflow}"
+          echo "$CLOUDSMITH_PASSWORD" | docker login docker.cloudsmith.io -u "$CLOUDSMITH_USERNAME" --password-stdin
       - name: Start stack
         run: |
           cd docker
