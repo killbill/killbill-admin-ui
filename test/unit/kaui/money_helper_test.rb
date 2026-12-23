@@ -9,6 +9,7 @@ module Kaui
     test 'includes most common currencies' do
       assert_includes currencies, 'USD'
       assert_includes currencies, 'BTC'
+      assert_includes currencies, 'XNO'
       assert_includes currencies, 'EUR'
     end
 
